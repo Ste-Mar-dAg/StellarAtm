@@ -1,5 +1,5 @@
 from Code.Exercice2.Atmosclass_constants import *
-from Code.Exercice2.2_3 import backward
+from Code.Exercice2.ex2_3 import backward, ax2
 
 # 2.4 - The Mass Density
 #Plot
@@ -36,7 +36,7 @@ ax4.text(-90, 1e-9, "Photosphere", color="green")
 ax4.text(1000, 1e-4, "Chromosphere", color="blue")
 ax4.text(2150, 1e-4, "TR", color="red")
 
-fig3.savefig(path+"part2_rhoVzett500.pdf", bbox_inches = "tight", dpi = 300)
+fig3.savefig(imagepath+"part2_rhoVzett500.pdf", bbox_inches = "tight", dpi = 300)
 
 
 #Factor between 0 and 2000 km

@@ -40,4 +40,4 @@ ax2.text(-75, 7e4, "Photosphere", color="green")
 ax2.text(1000, 7e4, "Chromosphere", color="blue")
 ax2.text(2150, 7e4, "TR", color="red")
 
-fig2.savefig(path+"part2_TVzett500.pdf", bbox_inches = "tight", dpi = 300)
+fig2.savefig(imagepath+"part2_TVzett500.pdf", bbox_inches = "tight", dpi = 300)

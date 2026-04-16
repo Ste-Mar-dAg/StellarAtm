@@ -1,4 +1,5 @@
 from Code.Exercice2.Atmosclass_constants import *
+from Code.Exercice2.ex2_5 import mH, nHtot
 
 #2.6 - Mass fraction of Hydrogen
 #Ratio
@@ -13,7 +14,7 @@ ax7.set_xlabel(r"Height ($\frac{km}{10^{3}}$)")
 ax7.set_ylabel(r"Ratio $\frac{m_Hn^{total}_H}{\rho}$")
 ax7.set_title(r"Ratio $\frac{m_Hn^{total}_H}{\rho}$ as a function of height (z)")
 
-fig5.savefig(path+"part2_ratioVz.pdf", bbox_inches = "tight", dpi=300)
+fig5.savefig(imagepath+"part2_ratioVz.pdf", bbox_inches = "tight", dpi=300)
 
 
 #Population density and electron density
@@ -31,4 +32,4 @@ ax8.set_ylabel(r"Population density at different levels $m^{-3}$ and electron de
 ax8.set_title(r"Population density of different energy levels of Hydrogen and electron density as a function of height ($\frac{km}{10^3}$)")
 ax8.legend()
 
-fig6.savefig(path+"part2_poplevelrhoVz.pdf", bbox_inches = "tight", dpi=300)
+fig6.savefig(imagepath+"part2_poplevelrhoVz.pdf", bbox_inches = "tight", dpi=300)

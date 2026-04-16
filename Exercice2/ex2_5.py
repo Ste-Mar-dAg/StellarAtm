@@ -1,4 +1,5 @@
 from Code.Exercice2.Atmosclass_constants import *
+from Code.Exercice2.ex2_3 import ax2
 
 #2.5 - The scale height
 #Plot
@@ -38,4 +39,4 @@ ax6.text(-90, 4e6, "Photosphere", color="green")
 ax6.text(1000, 4e6, "Chromosphere", color="blue")
 ax6.text(2150, 4e6, "TR", color="red")
 
-fig4.savefig(path+"part2_HVz.pdf", bbox_inches = "tight", dpi=300)
+fig4.savefig(imagepath+"part2_HVz.pdf", bbox_inches = "tight", dpi=300)
