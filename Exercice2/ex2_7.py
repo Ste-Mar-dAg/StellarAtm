@@ -1,4 +1,4 @@
-from Atmosclass_constants import *
+from LoadFALC_Constants import *
 from ex2_5 import nHtot
 
 # 2.7 - Computing LTE populations

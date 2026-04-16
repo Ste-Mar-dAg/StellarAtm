@@ -1,5 +1,5 @@
-from Code.Exercice2.Atmosclass_constants import *
-from Code.Exercice2.ex2_3 import backward, ax2
+from LoadFALC_Constants import *
+from ex2_3 import backward, ax2
 
 # 2.4 - The Mass Density
 #Plot

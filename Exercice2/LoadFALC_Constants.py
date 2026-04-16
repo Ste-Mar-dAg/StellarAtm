@@ -1,3 +1,8 @@
+from Atmosclass import Atmos
+
+import __main__
+__main__.Atmos = Atmos
+
 import pickle
 import numpy as np
 import matplotlib.pyplot as plt
@@ -5,17 +10,6 @@ import matplotlib.pyplot as plt
 # Set up path to save figures to
 filepath = "C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\Models\\AS7017-FALC-atmosphere.pkl"
 imagepath = "C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\Report\\images\\"
-
-class Atmos :
-    """Define a class to store the FALC model data"""
-    def __init__(self) :
-        z = None
-        T = None
-        rho = None
-        ne = None   
-        nH = None
-        vturb = None
-        t500 = None
 
 
 # Pull the data and pull it into the class

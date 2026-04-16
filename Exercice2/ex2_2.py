@@ -1,4 +1,4 @@
-from Code.Exercice2.Atmosclass_constants import *
+from LoadFALC_Constants import *
 
 # 2.2 - Photon mean free imagepath
     # Extinction coefficient

@@ -1,5 +1,5 @@
-from Code.Exercice2.Atmosclass_constants import *
-from Code.Exercice2.ex2_5 import mH, nHtot
+from LoadFALC_Constants import *
+from ex2_5 import mH, nHtot
 
 #2.6 - Mass fraction of Hydrogen
 #Ratio

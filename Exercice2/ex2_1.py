@@ -1,4 +1,4 @@
-from Atmosclass_constants import *
+from LoadFALC_Constants import *
 
 # 2.1 - The continuum optical depth scale 
     # Plot t500 (optical depth at 500nm) versus z (height)
