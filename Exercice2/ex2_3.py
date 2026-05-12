@@ -13,9 +13,9 @@ fig2, ax2 = plt.subplots(1,1)
 ax2.plot(falc.z/z_div, falc.T, color = "black")
 ax2.grid(alpha=0.3)
 ax2.set_yscale("log")
-ax2.set_xlabel(r"Height ($\frac{km}{10^{3}}$)")
+ax2.set_xlabel(r"Height (Km)")
 ax2.set_ylabel("Temperature (K)")
-ax2.set_title(r"Temperature (K) as a function of height ($\frac{Km}{10^{3}}$) and log optical depth at 500 nm")
+ax2.set_title(r"Temperature (K) as a function of height (Km) and log optical depth at 500 nm")
 
     #second axis
 ax3 = ax2.twiny()

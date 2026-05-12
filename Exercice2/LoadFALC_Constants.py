@@ -25,6 +25,8 @@ z_div = 10**3
 k_B = 1.38e-23   #J/K
 me = 9.11e-31    #Kg
 h = 6.63e-34      #J*s
+eV = 1.60217657e-19 #J
+light = 3e8          #m/s
 
 
 # Multiplicities and Energies of Hydrogen
@@ -35,8 +37,9 @@ g3 = 18
 g4 = 32
 g5 = 50
 gion = 1
+gHmin = 1
 
-lstg = [g1, g2, g3, g4, g5, gion]
+lstg = np.array([g1, g2, g3, g4, g5, gion, gHmin])
 
 #Define the energies
 E1 = 0
@@ -45,5 +48,6 @@ E3 = 12.087
 E4 = 12.748
 E5 = 13.054
 Eion = 13.608
+EHmin = -0.754195
 
-lstE = [E1, E2, E3, E4, E5, Eion]
+lstE = np.array([E1, E2, E3, E4, E5, Eion, EHmin])*eV #eV -> J

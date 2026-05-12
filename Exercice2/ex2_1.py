@@ -6,7 +6,7 @@ fig, ax = plt.subplots(1,1)
 ax.plot(falc.z/z_div, falc.t500)
 ax.grid(alpha=0.3)
 ax.set_yscale("log")
-ax.set_xlabel(r"Height $(\frac{km}{10^{3}})$")
+ax.set_xlabel(r"Height (km)")
 ax.set_ylabel(r"Optical depth at $\lambda = 500 nm$")
 ax.set_title(r"Optical depth at $\lambda = 500 nm$ ($\tau_{500}$) as a function of height (z, km)")
 
