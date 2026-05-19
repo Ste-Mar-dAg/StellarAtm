@@ -130,10 +130,9 @@ def vertint(y, x, c0 = 1e-20):
       the result in c . Used to compute a tau scale from an opacity array . c0 is the 
       value of c at depth index 0 , i . e . , the constant of integration """
     if y.ndim == 1:
-        nz = x.shape
         c = np.zeros(y.shape)
         c[0] = c0
-        for i in range(len(c)):
+        for i in range(1, len(c)):
             c[i] = c[i-1] + 0.5 * (y[i-1] + y[i]) * abs(x[i-1] - x[i])
     
     elif y.ndim == 2:
@@ -201,11 +200,7 @@ def Planck(lam, T, c, h, k_B):
     x = hnu/kBT
 
     d = np.zeros(np.shape(lam))
-
-    mask1 = x < 700
-    mask2 = np.logical_not(mask1)
-    d[mask1] =  1 / np.expm1(x[mask1])
-    d[mask2] = np.exp(-x[mask2])
+    d =  1 / np.expm1(x)
 
     B_nu = (a * b * d)*c   # -> put back into wavelength
     
@@ -226,7 +221,7 @@ rect = patches.Rectangle((0.25e-6, 5), 0.25e-6, 5, linewidth=1, edgecolor='r',
                               facecolor='none', label="Balmer jump")
 ax15.add_patch(rect)
 
-ax15.set_ylabel(r"Emergent intensity ($W/m^2$)", wrap=True)
+ax15.set_ylabel(r"Emergent intensity ($W m^{-2}sr^{-1}Hz^{-1}$)", wrap=True)
 ax16.yaxis.set_label_position("right")
 ax15.grid(alpha=0.3)
 ax15.set_title(r"Intensity (W/m^2) at the surface of the star and temperature (K) and height (Km) at which $\tau_\nu=1$")
