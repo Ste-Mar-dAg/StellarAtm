@@ -1,6 +1,6 @@
 import numpy as np
 
-from ex5_1 import Tmatrix
+from Exercice5.ex5_1 import Tmatrix
 
 # 5.3 - Lambda-matrix
 

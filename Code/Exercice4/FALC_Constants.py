@@ -1,4 +1,4 @@
-from Atomdata import Atomdata
+from Exercice4.Atomdata import Atomdata
 
 import __main__
 __main__.Atomdata = Atomdata
@@ -8,7 +8,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 #make path to be able to access everythin in Exercise 1 and 4
-from Module import make_path
+from Exercice4.Module import make_path
 make_path()
 
 # Set up path to save figures to
