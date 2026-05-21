@@ -38,7 +38,7 @@
 \begin{document}
 \maketitle
 
-The code for this report, a latex version and all the figures are available at \href{URL}{text}
+The code for this report, the LAtex version and all the figures are available \href{https://github.com/AlbanSMA/StellarAtm}{here}. Figures which might not yet be in the right place are mentioned in the section to which they belong.
 
 \setcounter{section}{1}
 \section{A plane-parallel model of the solar atmosphere}
@@ -47,39 +47,42 @@ The code for this report, a latex version and all the figures are available at \
 \begin{figure}[ht!]
     \centering
     \includegraphics[width = 0.75\textwidth]{images/part2_t500Vz.pdf}
-    \label{fig:part2_1plot}
     \caption{Figure representing the optical depth at $\lambda$ = 500 nm as a function of height in the solar atmosphere model FALC.}
+    \label{fig:part2_1plot}
 \end{figure}
+This section contains figure \ref{fig:part2_1plot}.
 
 % mention something about the plot
-The optical depth as a function of a small length ds is given by the formula : $$d\tau_\nu = \alpha_\nu * ds$$ So the optical depth as a function of height is $$\tau_\nu = \int^s_{s_0} \alpha_\nu ds$$ So, $\tau_{500}$ decreases monotonically with height because the extinction coefficient decreases with height.
 
-The height at which $\tau_{500}$ = 1 is z = 23.5. It was probably chosen as the zero point of the height scale because it is the point from which most of the continuum source function comes.
+\noindent The optical depth as a function of a small length ds is given by the formula : $$d\tau_\nu = \alpha_\nu * ds$$ So the optical depth as a function of height is $$\tau_\nu = \int^s_{s_0} \alpha_\nu ds$$ And $\tau_{500}$ decreases monotonically with height because the extinction coefficient decreases with height.
+
+The height at which $\tau_{500}$ = 1 is z = 23.5. It was probably chosen as the zero point of the height scale because it is the point from which most of the continuum source function originates.
 
 \subsection{Photon mean free path}
 % add better explanation to this
 The minus sign in the formula comes from the fact that the optical depth is calculated from infinity to z while the extinction coefficient is calcualted from z to infinity.
 
 %add more to this second part too
-The edge case is handled by defining the derivative of the last point as the negative of the derivative of the previous point. So 
+The edge case is handled by defining the derivative of the last point as the negative of the derivative of the previous point. %So 
 
 
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_mfpVz.pdf}
-  \label{fig:part2_2plot}
   \caption{Figure representing the mean free path of a 500 nm photon as a function of height in the atmosphere of a star, simulated using the FALC model.}
+  \label{fig:part2_2plot}
 \end{figure}
-
+This section contains figure \ref{fig:part2_2plot}.
 %say something about the plot
 
 \subsection{The temperature}
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_TVzett500.pdf}
-  \label{fig:part2_3plot}
   \caption{Figure representing the temperature as a function of both height and log optical depth for the solar atmosphere model FALC.}
+  \label{fig:part2_3plot}
 \end{figure}
+This section contains figure \ref{fig:part2_3plot}.
 %say something about this figure
 %and make the title visible
 
@@ -87,12 +90,14 @@ The edge case is handled by defining the derivative of the last point as the neg
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_rhoVzett500.pdf}
-  \label{fig:part2_4plot}
   \caption{Figure representing the mass density as a function of both height and log optical depth for the solar atmosphere model FALC.}
+  \label{fig:part2_4plot}
 \end{figure}
+This section contains figure \ref{fig:part2_4plot}.
 %add something about the figure
 
-The factor between z=0 Km and z=2000 Km is of $1.3\cdot 10^7$. The density at z=0 is $3.1\cdot 10^{-4}\hspace{3pt}kg\cdot m^{-3}$, while the density at sea level on Earth is $1.2250\hspace{3pt}kg\cdot m^{-3}$ \parencite{noauthor_density_2026}. So the solar atmosphere at z=0 Km is much much less dense than the earth atmopshere, by a factor of nearly $10^{-4}$.
+
+\noindent The factor between z=0 Km and z=2000 Km is of $1.3\cdot 10^7$. The density at z=0 is $3.1\cdot 10^{-4}\hspace{3pt}kg\cdot m^{-3}$, while the density at sea level on Earth is $1.2250\hspace{3pt}kg\cdot m^{-3}$ \parencite{noauthor_density_2026}. So the solar atmosphere at z=0 Km is much much less dense than the earth atmopshere, by a factor of nearly $10^{-4}$.
 
 
 \subsection{The scale height}
@@ -112,12 +117,13 @@ We want to derive $n(z) = n(z=0)\cdot\exp(-\frac{z}{H})$ from $\frac{dP}{dz} = -
 
 \begin{figure}[ht!]
   \centering
-  \includegraphics[width = 0.75\textwidth]{images/part2_HVz.pdf}
-  \label{fig:part2_5plot}
+  \includegraphics[width = 1\textwidth]{images/part2_HVz.pdf}
   \caption{Figure representing the scale height as a function of height in the atmosphere in the FALC solar atmosphere model. The black line assumes a constant mean particular mass with height, and the grey line, a non-constant one.}
+  \label{fig:part2_5plot}
 \end{figure}
+This section contains figure \ref{fig:part2_5plot}
 
-The second dimension of the array are the different energy state of the hydrogen atoms, the last being the ionised state.
+\noindent The second dimension of the array are the different energy state of the hydrogen atoms, the last being the ionised state.
 
 %We can see on the figure (\nameref{fig:part2_5plot}) that using a constant or non-constant mean particle mass influences the scale height, especially at smaller heights. It is not a very good assumption in the photosphere and chromosphere, as we can see the difference is of nearly $2\cdot 10^6$. The scale probably gets much larger in the transition region, because as we can see on figures \ref{fig:part2_3plot} and \ref{fig:part2_4plot}, both the temperature and density change abruptly in that region. As the scale height depends on both of these, and especially the temperature which grows more, it does too.
 %compare this with that of the earth
@@ -130,9 +136,10 @@ The second dimension of the array are the different energy state of the hydrogen
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_ratioVz.pdf}
-  \label{fig:part2_6plot}
   \caption{Figure representing the ratio $\frac{m_Hn^{total}_H}{\rho}$ as a function of height in the atmosphere in the FALC solar atmosphere model.}
+  \label{fig:part2_6plot}
 \end{figure}
+This section contains figure \ref{fig:part2_6plot}
 
 %This ratio is the ratio between the mass density of Hydrogen and the total mass density. It should be more or less constant, as most of the mass density in these layers should be Hydrogen. We can see when looking at the plot \ref{fig:part2_6plot} that this is indeed the case, as it varies by less than $10^{-6}$ over the height of the atmosphere.
 
@@ -143,20 +150,22 @@ The second dimension of the array are the different energy state of the hydrogen
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_poplevelrhoVz.pdf}
-  \label{fig:part2_6plot2}
   \caption{Figure representing the population density of energy levels n=1, n=2 and n=3 of Hydrogen and electron density as a function of height in the atmosphere}
+  \label{fig:part2_6plot2}
 \end{figure}
+
+This section contains figure \ref{fig:part2_6plot2}
 
 %comment on this 
 %explain why n=2 is so much lower than n=1 using Boltzmann
 %explain behaviour of n=1 and n=6 using Saha
-Boltzmann equation is equation \ref{eq:boltz1},
+\noindent Boltzmann equation is equation \ref{eq:boltz1},
 \begin{equation}
 \label{eq:boltz1}
 \frac{n_a}{n_b} = \frac{g_a}{g_b}e^{-(E_a-E_b)/k_BT},
 \end{equation}
 
-and Saha equation is equation \ref{eq:saha},
+\noindent and Saha equation is equation \ref{eq:saha},
 \begin{equation}
 \label{eq:saha}
 \frac{n_{i+1}}{n_i} = \frac{1}{n_e}\frac{2U_{i+1}}{U_i}(\frac{2\pi m_ek_BT}{h^2})^{3/2}\hspace{3pt}e^{-(E_{i+1}-E_i)/k_BT}.
@@ -164,67 +173,16 @@ and Saha equation is equation \ref{eq:saha},
 
 %explain why between z=0 and z=500 Km ne > np (proton density), where do extra electrons come from (where?)
 
-\subsection{Computing LTE populations}
-
-\begin{verbatim}
-from LoadFALC_Constants import *
-from ex2_5 import nHtot
-
-# 2.7 - Computing LTE populations
-#Define Boltzmann and Saha distribution functions
-def boltzmann(T, gl, gu, chil, chiu, k_B):
-    """For a given temperature T, the multiplicity of the level gl (lower) and gu (upper),
-    the energy of the lower (chil) and upper level (chiu), and the value of the Boltzmann
-    constant k_B, returns the population ratios of the levels"""
-    nratio = np.log10(gu/gl) + np.log10(np.exp(-(chiu-chil))) - np.log10(np.exp(k_B*T))
-    nratio = 10**nratio
-    return nratio
-
-def saha(T, ne, chiu, gl, gu, me, h, k_B):
-    """For a given temperature T, electron density ne, energy of the upper level chiu,
-    multiplicity of the lower (gl) and upper (gu) levels, the electron mass, Planck 
-    constant and Boltzmann constant, returns the ionized population density ratio"""
-    nratio1 = np.log10((1/ne)*((2*gu)/gl))
-    nratio2 = np.log10((2*np.pi*me))**3/2
-    nratio5 = np.log10((k_B*T)**(3/2))
-    nratio3 = np.log10((1/(h**2))**(3/2))
-    nratio4 = np.log10(np.exp(-(chiu)))
-    nratio6 = np.log10(np.exp((k_B*T)))
-    nratio = 10**(nratio1+nratio2+nratio3+nratio4+nratio5-nratio6)
-    return nratio
-
-def getLTEpopulations(falc, nHtot, lstg, lstE, k_B, me, h):
-    """Receive an instance of the Atmos class as defined in Atmosclass_constants.py,
-    returns the LTE Hydrogen population as a function of depth (axis=0) and energy 
-    levels (axis=1)"""
-
-    # Get populations for all the levels, including the ionised one
-    setpopn_1 = 2.5e20      #the units do not really matter
-    lstn = []
-    for i in range(0, len(lstg)-1):
-        n = boltzmann(falc.T, lstg[i-1], lstg[i], lstE[i-1], lstE[i], k_B)
-        lstn.append(n)
-    
-    nion = saha(falc.T, falc.ne, lstE[-1], lstg[-2], lstg[-1], me, h, k_B)
-    lstn.append(nion)
-
-    #Transform the list of levels populations to give it the right shape
-    lstn = np.array(lstn)
-    #Normalise with the known total from the non-LTE solution
-    normto1lstn = ((lstn.flatten() - np.min(lstn))/(np.max(lstn) - np.min(lstn))).reshape(len(falc.z), len(lstg))
-    print(np.sum(np.sum(normto1lstn)))
-
-    normtonHtotlstn = normto1lstn*np.broadcast_to(nHtot[:,None], (len(falc.z), len(lstg)))
-    return normtonHtotlstn
-\end{verbatim}
+\setcounter{subsection}{7}
 
 \subsection{LTE versus non-LTE hydrogen populations}
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_poplevelrhoLTEnonLTEVz.pdf}
-  \label{fig:part2_8plot2}
   \caption{Figure representing the population density of energy levels n=1 to 5 of Hydrogen and electron density as a function of height in the atmosphere within both LTE and non-LTE conditions}
+  \label{fig:part2_8plot2}
 \end{figure}
+This section contains figure \ref{fig:part2_8plot2}
 
 %why is the LTE proton density larger than the electron one in some places, is that physical, where do they come from, what do we need for n_p < n_e in the fonction ?
 
@@ -235,9 +193,11 @@ def getLTEpopulations(falc, nHtot, lstg, lstE, k_B, me, h):
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_poplevelwHminVz.pdf}
-  \label{fig:part2_9plot1}
   \caption{Figure representing the population density of energy level n=1, the proton density, the electron density, and the density of $H^-$ as a function of height in the atmosphere within LTE and non-LTE conditions except for the $H^-$ density which is only in LTE conditions}
+  \label{fig:part2_9plot1}
 \end{figure}
+
+This section contains figure \ref{fig:part2_9plot1}.
 
 %The H- density looks slightly wrong compared to the lecturer's
 %explain H- as function of temperature and electron density qualitatively
@@ -248,9 +208,11 @@ def getLTEpopulations(falc, nHtot, lstg, lstE, k_B, me, h):
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_extcoeffVlam.pdf}
-  \label{fig:part2_9plot2}
   \caption{Figure representing the extinction coefficient of wavelengths 250nm to 2500nm at depth points z = 1Km and z = 1454Km.}
+  \label{fig:part2_9plot2}
 \end{figure}
+
+This section contains figure \ref{fig:part2_9plot2}
 
 %explain the differences btween z=1 and z=1454 bcause of temp, ne and Saha and Boltzmann
 %go and get the values of z and T at which tau=1 for each wavelength
@@ -258,9 +220,11 @@ def getLTEpopulations(falc, nHtot, lstg, lstE, k_B, me, h):
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part2_zandT(tau=1)Vlam.pdf}
-  \label{fig:part2_9plot3}
   \caption{Figure representing the height and temperature at which the optical depth is 1 for wavelengths 250nm to 2500nm.}
+  \label{fig:part2_9plot3}
 \end{figure}
+
+\noindent This section contains figure \ref{fig:part2_9plot3}.
 
 \subsubsection{The Planck function}
 %made function get planck function for lam and T
@@ -270,13 +234,13 @@ First, we need to convert the wavelengths to frequencies (eq. \ref{eq:lamtonu}),
 \nu = \frac{c}{\lambda}
 \end{equation}
 
-Then, Planck's function is equation \ref{eq:planck1}.
+\noindent Then, Planck's function is equation \ref{eq:planck1}.
 \begin{equation}
 \label{eq:planck1}
 B_\nu(\nu, T) = \frac{2h\nu^3}{c^2}\frac{1}{\exp(\frac{h\nu}{k_BT})-1}.
 \end{equation}
 
-And finally, the Eddington-Barbier approximation at $\mu=1$ is equation \ref{eq:barbier}
+\noindent And finally, the Eddington-Barbier approximation at $\mu=1$ is equation \ref{eq:barbier}
 \begin{equation}
   \label{eq:barbier}
   I_\nu^+(\tau_\nu=0, \mu) \approx S_\nu(\tau_\nu = 1)
@@ -288,9 +252,11 @@ The intensity at the stellar surface, at which $\tau_\nu = 0$ and $\mu > 0$, is 
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part2_ITandzVlam.pdf}
-  \label{fig:part2_9plot4}
   \caption{Figure representing the emergent intensity and the temperature and the height at which the optical depth is 1.}
+  \label{fig:part2_9plot4}
 \end{figure}
+
+This section contains figure \ref{fig:part2_9plot4}.
 
 %explain the shape of the three curves, in term of opacity and temperature as function of height, point out the Balmer jump
 
@@ -302,42 +268,42 @@ The statistical equilibrium rate equation for a 2-level atom is eq. \ref{eq:stat
 n_1P_{12} = n_2P_{21},
 \end{equation}
 
-where $P_{12}$ and $P_{21}$ are the sum of the rates of the processes which excite and de-excite the atoms. These processes are collisional excitation and de-excitation, for which the rates are $C_{12}$ and $C_{21}$, spontaneous excitation and de-excitations, for which the rates are $A_{12}$ and $B_{21}\vec{J}$. Here, $\vec{J}$ is the radiation field . The last processus is induced de-excitation, for which the rate is $B_{21}\vec{J}$. So the statistical equilibrium rate equation can be rewritten as:
+\noindent where $P_{12}$ and $P_{21}$ are the sum of the rates of the processes which excite and de-excite the atoms. These processes are collisional excitation and de-excitation, for which the rates are $C_{12}$ and $C_{21}$, and spontaneous excitation and de-excitations, for which the rates are $A_{12}$ and $B_{21}\vec{J}$. Here, $\vec{J}$ is the radiation field . The last processus is induced de-excitation, for which the rate is $B_{21}\vec{J}$. So the statistical equilibrium rate equation can be rewritten as:
 
 \begin{equation}
 \label{eq:statrate}
 n_1(C_{12} + B_{12}\vec{J}) = n_2(A_{21} + B_{21}\vec{J} + C_{21}).
 \end{equation}
 
-Then we have that in local thermodynamical equilibrium eq.\ref{eq:LTE_Cs}, 
+\noindent Then we have that in local thermodynamical equilibrium eq. \ref{eq:LTE_Cs}, 
 \begin{equation}
   \label{eq:LTE_Cs}
 C_{12}n_1^{LTE} = C_{21}n_2^{LTE}.
 \end{equation}
 
-We can rewrite eq. \ref{eq:LTE_Cs} as eq. \ref{eq:ein11}:
+\noindent We can rewrite eq. \ref{eq:LTE_Cs} as eq. \ref{eq:ein11}:
 \begin{equation}
   \label{eq:ein11}
 \frac{C_{12}}{C_{21}} = \frac{n_2^{LTE}}{n_1^{LTE}},
 \end{equation}
 
 
-and from Boltzmann equation (eq. \ref{eq:boltz}), we know
+\noindent and from Boltzmann equation (eq. \ref{eq:boltz}), we know
 \begin{equation}
   \label{eq:boltz}
   \frac{n_2}{n_1} = \frac{g_2}{g_1}e^{-(E_2-E_1)/k_BT} = \frac{g_2}{g_1}e^{-h\nu/k_BT},
 \end{equation}
 
-from which we get eq. \ref{eq:ein12}
+\noindent from which we get eq. \ref{eq:ein12}:
 \begin{equation}
   \label{eq:ein12}
 C_{12} = \frac{g_2}{g_1}C_{21}e^{-h\nu/k_BT}.
 \end{equation}
 
-Then, the Einstein relations, which describe the Einstein constants ($C_{12}$, $B_{12}$, $A_{21}$, $B_{21}$ and $C_{21}$) as functions of each others, are eq. \ref{eq:ein1}, \ref{eq:ein2} and \ref{eq:ein3}.
+Then, the Einstein relations, which describe the Einstein constants ($C_{12}$, $B_{12}$, $A_{21}$, $B_{21}$ and $C_{21}$) as functions of each others, are eq. \ref{eq:ein1} and \ref{eq:ein2},
 \begin{equation}
   \label{eq:ein1}
-  \frac{A_{21}}{B_{21}} = \frac{2h\nu^3}{c^2}
+  \frac{A_{21}}{B_{21}} = \frac{2h\nu^3}{c^2},
 \end{equation}
 
 \begin{equation}
@@ -345,16 +311,16 @@ Then, the Einstein relations, which describe the Einstein constants ($C_{12}$, $
   \frac{B_{12}}{B_{21}} = \frac{g_2}{g_1},
 \end{equation}
 
-and the equation we just derived, equation \ref{eq:ein3},
+\noindent and the equation we just derived, equation \ref{eq:ein3},
 
 \begin{equation}
   \label{eq:ein3}
   \frac{C_{12}}{C_{21}} = \frac{g_2}{g_1}e^{-h\nu/k_BT}.
 \end{equation}
 
-Using these relations, we can rewrite equation \ref{eq:statrate}.
+\noindent Using these relations, we can rewrite equation \ref{eq:statrate}.
 
-\begin{equation}
+\begin{equation*}
   \label{eq:der3}
   \centering
   \begin{split}
@@ -364,7 +330,7 @@ Using these relations, we can rewrite equation \ref{eq:statrate}.
     \Leftrightarrow \frac{n_1}{n_2}\frac{g_2}{g_1} - 1 &= \frac{A_{21} + B_{21}\vec{J} + C_{21}}{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}} - \frac{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}}{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}}\\
       &= \frac{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}}.\\
   \end{split}
-\end{equation}
+\end{equation*}
 
 The general expression for the line source function is equation \ref{eq:linesourcefunc},
 \begin{equation}
@@ -372,15 +338,15 @@ The general expression for the line source function is equation \ref{eq:linesour
     S_L = \frac{2h\nu^3}{c^2}(\frac{n_1}{n_2}\frac{g_2}{g_1} - 1)^{-1}.
 \end{equation}
 
-We can rewrite this equation \ref{eq:linesourcefunc}, using the expression we just derived (eq. \ref{eq:der3}), and Planck's function (eq. \ref{eq:planck}):
+\noindent We can rewrite this equation \ref{eq:linesourcefunc}, using the expression we just derived (eq. \ref{eq:der3}), and Planck's function (eq. \ref{eq:planck}):
 
 \begin{equation}
   \label{eq:planck}
   B_\nu = \frac{2h\nu^3}{c^2}\frac{1}{\exp(\frac{h\nu}{k_BT})-1}
 \end{equation}
 
-Equation \ref{eq:linesourcefunc} becomes:
-\begin{equation}
+\noindent Equation \ref{eq:linesourcefunc} becomes:
+\begin{equation*}
   \centering
   \begin{split}
     S_L &= \frac{2h\nu^3}{c^2}(\frac{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}})^{-1}\\
@@ -389,7 +355,7 @@ Equation \ref{eq:linesourcefunc} becomes:
     &= \frac{\frac{C_{21}}{B_{21}}e^{-h\nu/k_BT} + \vec{J}}{1 + \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})}\\
     &= \frac{\vec{J}+ \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})B_\nu}{1 + \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})}\\
   \end{split}
-\end{equation}
+\end{equation*}
 
 We now define $\epsilon' = \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})$, so equation \ref{eq:linesourcefunc} becomes equation \ref{eq:finalS_L}.
 \begin{equation}
@@ -432,28 +398,30 @@ We can also rewrite $\epsilon$ as a function of the Einstein coefficients and Pl
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part4_Iandzt1Vlam.pdf}
-  \label{fig:part4_2plot}
   \caption{Figure representing the intensity and height at which $\tau_\nu = 1$ in the FALC model for CaII.}
+  \label{fig:part4_2plot}
 \end{figure}
+
+This section contains figure \ref{fig:part4_2plot}.
 
 %say a few words about it
 
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part4_Iandzt1Vlamzoomed.pdf}
-  \label{fig:part4_2plot2}
   \caption{Figure representing the intensity and height at which $\tau_\nu = 1$ in the FALC model for CaII, zoomed in around the central wavelength of the line.}
+  \label{fig:part4_2plot2}
 \end{figure}
-
+This section contains figure \ref{fig:part4_2plot2}.
 %say a few words about this one too 
 
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part4_Iandzt1Vlamzoomedoneplot.pdf}
-  \label{fig:part4_2plot3}
   \caption{Figure representing the intensity and height at which $\tau_\nu = 1$ in the FALC model for CaII, zoomed in around the central wavelength of the line.}
+  \label{fig:part4_2plot3}
 \end{figure}
-
+This section contains figure \ref{fig:part4_2plot3}.
 % and this one
 %explain how observing intesnity at specific lam can be used to investigate source function at height in atm.
 
@@ -464,8 +432,8 @@ First, we need to convert the wavelength to frequency, which is equation \ref{wa
   \nu = \frac{c}{\lambda}
 \end{equation}
 
-Then we need to modify equation \ref{eq:planck}, which is Planck's function, to give us the temperature given the wavelength and intensity:
-\begin{equation}
+\noindent Then we need to modify equation \ref{eq:planck}, which is Planck's function, to give us the temperature given the wavelength and intensity:
+\begin{equation*}
   \centering
   \begin{split}
     B_\nu &= \frac{2h\nu^3}{c^2}\frac{1}{\exp(\frac{h\nu}{k_BT}) - 1}\\
@@ -475,30 +443,31 @@ Then we need to modify equation \ref{eq:planck}, which is Planck's function, to 
     \Leftrightarrow \frac{k_BT}{h\nu} &= \frac{1}{\ln(\frac{2h\nu^3}{B_\nu c^2} + 1)}\\
     \Leftrightarrow T &= \frac{h\nu}{k_B}\frac{1}{\ln(\frac{2h\nu^3}{B_\nu c^2} + 1)}\\
   \end{split}
-\end{equation}
+\end{equation*}
 
-We also need the source function equation, which is the equation \ref{eq:linesourcefunc} from part 3. Finally, we will also need the $J_{\nu0}$, which we can derive from \cite{rutten_radiative_2003}. Starting from equation \ref{eq:uprate}.
+We also need the source function equation, which is the equation \ref{eq:linesourcefunc} from part 3. Finally, we will need $J_{\nu0}$, which we can derive from \cite{rutten_radiative_2003}. Starting from equation \ref{eq:uprate},
 
 \begin{equation}
   \label{eq:uprate}
-  n_l R_{lu} = n_l B_{lu} \vec{J_{\nu0}}
+  n_l R_{lu} = n_l B_{lu} \vec{J_{\nu0}}.
 \end{equation}
 
-We get :
-\begin{equation}
+\noindent We get :
+\begin{equation*}
   \centering
   \begin{split}
       n_l R_{lu} &= n_l B_{lu} \vec{J_{\nu0}}\\
     \Leftrightarrow \frac{R_{lu}}{B_{lu}} &= \vec{J_{\nu0}}
   \end{split}
-\end{equation}
+\end{equation*}
 
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part_4TVz.pdf}
-  \label{fig:part4_3plot}
   \caption{Figure showing the temperature as a function of height for the temperature from a Planck function and from a 2-level source function for the CaII line.}
+  \label{fig:part4_3plot}
 \end{figure}
+This section contains figure \ref{fig:part4_3plot}.
 
 %talk about this in the chromosphere and higher
 %is the line source function LTE or not, and explain shape of line profile in terms of source function and Eddington-Barbier approximation
@@ -507,18 +476,19 @@ We get :
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part_4TVzwtau.pdf}
-  \label{fig:part4_4plot}
   \caption{Figure showing the temperature as a function of height for the temperature from a Planck function and from a 2-level source function for the CaII line. It includes both a height and optical depth x-axis for ease of understanding}
+  \label{fig:part4_4plot}
 \end{figure}
-
+This section contains figure \ref{fig:part4_4plot}.
 %say a word aboutthis
 
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part_4epsprobaVheightwtau.pdf}
-  \label{fig:part4_4plot1}
   \caption{Figure showing the destruction probability of photons as a function of height in the FALC model. It includes both a height and optical depth x-axis for ease of understanding, and different scales of $\epsilon$ to see how it scales with $\tau$}
+  \label{fig:part4_4plot1}
 \end{figure}
+\noindent This section contains figure \ref{fig:part4_4plot1}.
 
 %tau = 1/epsilon^{1/2}
 % tau*epsilon^{1/2} = 1
@@ -541,25 +511,25 @@ The Eddington-Barbier approximation is equation \ref{eq:barbier2}:
   I^+_\nu(\tau_\nu=0,\mu) \approx S_\nu(\tau_\nu = \mu).
 \end{equation}
 
-It means that at the depth where the optical depth is zero, or the surface of the star, the intensity is equal to the source function at the cosine of the angle equal to the optical depth. If I look straight down into the star, then the intensity is equal to the source function at $\tau_\nu=1$. At an angle parallel to the surface of the star ($\mu=0$), it is the source function at $\tau_\nu = 0$, the surface of the star.
+It means that at the depth where the optical depth is zero, or the surface of the star, the intensity is equal to the source function at the cosine of the angle equal to the optical depth. If one looks straight down into the star, then the intensity is equal to the source function at $\tau_\nu=1$. At an angle parallel to the surface of the star ($\mu=0$), it is the source function at $\tau_\nu = 0$, the surface of the star.
 
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part_4SLandzt1Vlam.pdf}
-  \label{fig:part4_4plot2}
   \caption{Figure showing the source function from the Eddingtion-Barbier approximation, and the line profile of the CaII line from the FALC model.}
+  \label{fig:part4_4plot2}
 \end{figure}
-
+This section contains figure \ref{fig:part4_4plot2}.
 %how should curve behave if EB approx exactly valid ? Is it ?
 
 
 \begin{figure}[ht!]
   \centering
   \includegraphics[width = 0.75\textwidth]{images/part_4IVtau.pdf}
-  \label{fig:part4_4plot3}
   \caption{Figure showing the line profile of the CaII line from the FALC model versus the optical depth in a range 0.1 to 3.}
+  \label{fig:part4_4plot3}
 \end{figure}
-
+This section contains figure \ref{fig:part4_4plot3}.
 % Are the assumptions that go into the EB approximation valid? If not, which condition(s) is/are is not valid?
 
 
@@ -567,14 +537,14 @@ It means that at the depth where the optical depth is zero, or the surface of th
 
 \subsection{The Feautrier method and the $\Lambda$ operator}
 
-We want an equation of the shape of equation \ref{eq:feautriercstt}
+We can determine the radiative transfer inside the star using an equation of the shape of equation \ref{eq:feautriercstt}:
 
 \begin{equation}
   \label{eq:feautriercstt}
     - A_iP_{i-1} + B_iP_i - C_iP_{i+1} = S_i
 \end{equation}
 
-The values of A, B and C are equations \ref{eq:A_i}, \ref{eq:B_i} and \ref{eq:C_i}, as shown by \cite{rutten_radiative_2003}.
+\noindent The values of A, B and C are equations \ref{eq:A_i}, \ref{eq:B_i} and \ref{eq:C_i}, as shown by \cite{rutten_radiative_2003}.
 
 \begin{equation}
   \label{eq:A_i}
@@ -591,56 +561,55 @@ The values of A, B and C are equations \ref{eq:A_i}, \ref{eq:B_i} and \ref{eq:C_
   C_i = \frac{2\mu^2}{\Delta\tau_i(\Delta\tau_{i-1} + \Delta\tau_i)}
 \end{equation}
 
-However, the boundary points cannot be determined from this, so we need to derive them independently. Starting with the bottom boundary $P_0$, as $P_{-1}$ is not defined. 
+\noindent However, the boundary points cannot be determined from this, so we need to derive them independently. Starting with the bottom boundary $P_0$, as $P_{-1}$ is not defined. 
 
 We have eq. \ref{eq:2ndordertransp}:
 \begin{equation}
   \label{eq:2ndordertransp}
-  \mu^2\frac{d^2P(\tau,\mu)}{d\tau^2} = P(\tau, \mu) - S(\tau)
+  \mu^2\frac{d^2P(\tau,\mu)}{d\tau^2} = P(\tau, \mu) - S(\tau),
 \end{equation}
 
-Where P and R are defined by equations \ref{eq:P} and \ref{eq:R}.
+\noindent where P and R are defined by equations \ref{eq:P} and \ref{eq:R}.
 
 \begin{equation}
   \label{eq:P}
   P = \frac{1}{2}(I^+(\mu) + I^-(\mu)),
 \end{equation}
 
-and 
+\noindent and 
 
 \begin{equation}
   \label{eq:R}
   R = \frac{1}{2}(I^+(\mu) - I^-(\mu)).
 \end{equation}
 
-At the surface of the star, $I^-(\mu)$ is 0, as there is no light coming from outside. So, $P_0=R_0=\frac{1}{2}(I^+(\mu))$. Then, we can obtain $P_0$ by approximating $P_1$ from a second order Taylor expansion around $P_0$, which is eq. \ref{eq:P_1Taylorexp}.
+At the surface of the star, $I^-(\mu)$ is 0, as there is no light coming from outside. So, $P_0=R_0=\frac{1}{2}(I^+(\mu))$. Then, we can obtain $P_0$ by approximating $P_1$ from a second order Taylor expansion around $P_0$, which is eq. \ref{eq:P_1Taylorexp}:
 
 \begin{equation}
   \label{eq:P_1Taylorexp}
-    P_1 = P_0 + \Delta\tau_0 \frac{dP_0}{d\tau} + \frac{\Delta\tau_0^2}{2} \frac{d^2P_0}{d\tau^2}
+    P_1 = P_0 + \Delta\tau_0 \frac{dP_0}{d\tau} + \frac{\Delta\tau_0^2}{2} \frac{d^2P_0}{d\tau^2}.
 \end{equation}
 
-Because of the way P and R are defined, we also have eq. \ref{eq:PRrel}.
+\noindent Because of the way P and R are defined, we also have eq. \ref{eq:PRrel}.
 
 \begin{equation}
   \label{eq:PRrel}
   \mu\frac{dP_0}{d\tau} = R_0
 \end{equation}
 
-So we can rewrite the Taylor expansion around $P_0$ as an equation which fits eq. \ref{eq:feautriercstt}.
-
-\begin{equation}
+\noindent So we can rewrite the Taylor expansion around $P_0$ as an equation which fits eq. \ref{eq:feautriercstt}.
+\begin{equation*}
   \centering
   \begin{split}
     P_1 &= P_0 + \Delta\tau_0 \frac{dP_0}{d\tau} + \frac{\Delta\tau_0^2}{2} \frac{d^2P_0}{d\tau^2}\\
      &= P_0 + \Delta\tau_0 \frac{R_0}{\mu} + \frac{\Delta\tau_0^2}{2} \frac{P_0 - S_0}{\mu^2}\\
      &= P_0 + \Delta\tau_0 \frac{P_0}{\mu} + \frac{\Delta\tau_0^2}{2} \frac{P_0 - S_0}{\mu^2}\hspace{30pt}\textrm{($P_0=R_0$ as $I^-=0$)}\\
   \end{split}  
-\end{equation}
+\end{equation*}
 
-If we rewrite this equation into the same shape as equation \ref{eq:feautriercstt} with $P_0$, $P_1$ and $S_0$ as variables, we obtain:
+If we rewrite this equation with $P_0$, $P_1$ and $S_0$ as variables, and so as to make the constants A, B and C appear, we obtain:
 
-\begin{equation}
+\begin{equation*}
   \centering
   \begin{split}
     P_1 &= P_0 + \Delta\tau_0 \frac{P_0}{\mu} + \frac{\Delta\tau_0^2}{2} \frac{P_0 - S_0}{\mu^2}\\
@@ -651,16 +620,16 @@ If we rewrite this equation into the same shape as equation \ref{eq:feautriercst
     \Leftrightarrow -2\mu^2\frac{P_1}{\Delta\tau_0^2} +  2\mu^2\frac{P_0}{\Delta\tau_0^2} + 2\mu\frac{P_0}{\Delta\tau_0} + P_0 &= S_0\\
     \Leftrightarrow P_1(\frac{-2\mu^2}{\Delta\tau_0^2}) + P_0(\frac{2\mu^2}{\Delta\tau_0^2} + \frac{2\mu}{\Delta\tau_0} + 1) &= S_0\\
   \end{split}
-\end{equation}
+\end{equation*}
 
-This is of the form $B_0P_0 - C_0P_1 = S_0$, where $C_0$ is eq. \ref{eq:C_0},
+\noindent This is of the form $B_0P_0 - C_0P_1 = S_0$, where $C_0$ is eq. \ref{eq:C_0},
 
 \begin{equation}
   \label{eq:C_0}
   C_0 = \frac{2\mu^2}{\Delta\tau_0^2},
 \end{equation}
 
-and $B_0$ is equation \ref{eq:B_0},
+\noindent and $B_0$ is equation \ref{eq:B_0},
 
 \begin{equation}
   \label{eq:B_0}
@@ -685,9 +654,9 @@ We still have $R_n = \mu\frac{dP_n}{d\tau_n}$, but we cannot rewrite this as $P_
   \end{split}
 \end{equation}
 
-So the Taylor expansion approximation can be rewritten as:
+\noindent So the Taylor expansion approximation can be rewritten as:
 
-\begin{equation}
+\begin{equation*}
   \centering
   \begin{split}
     P_{n-1} &= P_n + \Delta\tau\frac{dP_n}{d\tau_n} + \frac{\Delta\tau^2}{2}\frac{d^2P_n}{d\tau_n^2}\\
@@ -701,7 +670,7 @@ So the Taylor expansion approximation can be rewritten as:
     \Leftrightarrow (\frac{2\Delta\tau\mu - \Delta\tau^2}{2\mu^2})^{-1}P_{n-1} - (\frac{2\Delta\tau\mu - \Delta\tau^2}{2\mu^2})^{-1}P_n + P_n &= S_n\\
     \Leftrightarrow \frac{2\mu^2}{\Delta\tau(2\mu - \Delta\tau)}P_{n-1} + (1 - \frac{2\mu^2}{\Delta\tau(2\mu - \Delta\tau)})P_n &= S_n\\
   \end{split}
-\end{equation}
+\end{equation*}
 
 This is of the right form, and we have $A_n$ and $B_n$ in equation \ref{eq:A_n} and \ref{eq:B_n},
 
