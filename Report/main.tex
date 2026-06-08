@@ -688,5 +688,65 @@ and
 
 %In this exercise we assume that I+ n−1 = Sn−1 for simplicity. Why is that a reasonable assumption? What would be a more accurate expression?
 
+\setcounter{subsection}{2}
+
+\subsection{$\Lambda$-matrix}
+
+\begin{figure}[ht!]
+  \centering
+  \includegraphics[width = 0.75\textwidth]{images/part_5Lammatrix.pdf}
+  \caption{Lambda matrix for $\tau$ along a logarithmic scale between $10^{-4}$ and 100.}
+  \label{fig:part5_3plot}
+\end{figure}
+
+%what do the rows represent
+% why is the matrix almost diagonal for tau >> 1
+
+%the value of J for tau much smaller than 1 is about 0.5, the value of J tau much bigger than 1 is about 1, is that expected: yes, I think?
+
+\subsection{Direct solution of the two-level problem}
+
+We have equation \ref{eq:S}:
+\begin{equation}
+  \label{eq:S}
+  S = (1-\epsilon)\Lambda[S] + \epsilon B
+\end{equation}
+
+and we want to solve it for S.
+
+\begin{equation}
+  \centering
+  \begin{split}
+    S &= (1-\epsilon)\Lambda[S] + \epsilon B\\
+    \Leftrightarrow S - (1-\epsilon)\Lambda[S] &= \epsilon B\\
+    \Leftrightarrow S (1 - (1-\epsilon)\Lambda) &= \epsilon B\\
+    \Leftrightarrow S &= (1 - (1-\epsilon)\Lambda)^{-1}[\epsilon B]\\
+  \end{split}
+\end{equation}
+
+\begin{figure}[ht!]
+  \centering
+  \includegraphics[width = 0.75\textwidth]{images/part_5SJBVtau.pdf}
+  \caption{S, J and B as a function of the optical depth using a Lambda matrix and the equation for S above.}
+  \label{fig:part5_4plot}
+\end{figure}
+
+%explain the shape of the curves
+
+\begin{figure}[ht!]
+  \centering
+  \includegraphics[width = 0.75\textwidth]{images/part_5tauVdiffS.pdf}
+  \caption{S and B as a function of optical depth for different values of $\epsilon$.}
+  \label{fig:part5_4plot2}
+\end{figure}
+
+%explain the shape of the source functions in terms of the sqrt(epsilon) law and the thermalisation depth
+
+\section{Iterative solution to the non-LTE problem}
+\subsection{$\Lambda$-iteration}
+
+
+
+
 \printbibliography
 \end{document}
