@@ -745,6 +745,11 @@ and we want to solve it for S.
 \section{Iterative solution to the non-LTE problem}
 \subsection{$\Lambda$-iteration}
 
+The largest eigenvalue of F is 0.99. If I decreases $\epsilon$, the largest eigenvalue gets closer to 1. The error decreases at a rate of $(1-\epsilon)$, so for the error to decrease by a 1000, the number of iterations n must be such that $(1-\epsilon)^n = 1000$ or, $n = \ln(1000)/ln(1-\epsilon)$. This is equal to 69074 iterations. 
+
+The factor between the absolute error and the correction is $\frac{\lambda_{max}}{1 - \lambda_{max}}$, where $\lambda_{max} = 1-\epsilon$, and $\epsilon$ is $10^{-4}$. So the factor between the correction and the absolute error is 9999, nearly 10 000 times larger.
+
+\subsection{Accelerated $\Lambda-iteration$}
 
 
 

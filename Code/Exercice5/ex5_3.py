@@ -46,5 +46,3 @@ fig.savefig(imagepath+"part_5Lammatrix.pdf", dpi=300, bbox_inches="tight")
 # Then get J from it
 S = np.ones((n))
 J = Lambda @ S
-print("J at tau << 1: ", J[tau < 1e-3])
-print("J at tau >> 1: ", J[tau > 1e1])
