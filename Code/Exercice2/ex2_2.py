@@ -12,11 +12,11 @@ def derivative(x,y):
 
 a_nu = - derivative(falc.z, falc.t500)
 
-    # Photon mean free imagepath
+    # Photon mean free path
 mfp = 1/a_nu    #definition
 
 fig1, ax1 = plt.subplots(1,1)
-ax1.plot(falc.z[:-1]/z_div, mfp, color = "red")
+ax1.plot(falc.z[:-1]/z_div, mfp/z_div, color = "red")
 ax1.grid(alpha=0.3)
 ax1.set_yscale("log")
 ax1.set_xlabel("Height (km)")

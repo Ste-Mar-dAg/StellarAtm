@@ -282,11 +282,11 @@ The statistical equilibrium rate equation for a 2-level atom is eq. \ref{eq:stat
 n_1P_{12} = n_2P_{21},
 \end{equation}
 
-\noindent where $P_{12}$ and $P_{21}$ are the sums of the rates of the processes which excite and de-excite the atoms. These processes are collisional excitation and de-excitation, for which the rates are $C_{12}$ and $C_{21}$, and spontaneous excitation and de-excitations, for which the rates are $A_{12}$ and $B_{21}\vec{J}$. Here, $\vec{J}$ is the radiation field . The last process is induced de-excitation, for which the rate is $B_{21}\vec{J}$. So the statistical equilibrium rate equation can be rewritten as:
+\noindent where $P_{12}$ and $P_{21}$ are the sums of the rates of the processes which excite and de-excite the atoms. These processes are collisional excitation and de-excitation, for which the rates are $C_{12}$ and $C_{21}$, and spontaneous excitation and de-excitations, for which the rates are $A_{12}$ and $B_{21}\overline{J}$. Here, $\overline{J}$ is the radiation field . The last process is induced de-excitation, for which the rate is $B_{21}\overline{J}$. So the statistical equilibrium rate equation can be rewritten as:
 
 \begin{equation}
 \label{eq:statrate}
-n_1(C_{12} + B_{12}\vec{J}) = n_2(A_{21} + B_{21}\vec{J} + C_{21}).
+n_1(C_{12} + B_{12}\overline{J}) = n_2(A_{21} + B_{21}\overline{J} + C_{21}).
 \end{equation}
 
 \noindent Then we have that in local thermodynamic equilibrium eq. \ref{eq:LTE_Cs}, 
@@ -338,11 +338,11 @@ Then, the Einstein relations, which describe the Einstein constants ($C_{12}$, $
   \label{eq:der3}
   \centering
   \begin{split}
-    n_1(C_{12} + B_{12}\vec{J}) &= n_2(A_{21} + B_{21}\vec{J} + C_{21})\\
-    \Leftrightarrow \frac{n_1}{n_2} &= \frac{A_{21} + B_{21}\vec{J} + C_{21}}{C_{12} + B_{12}\vec{J}}\\
-    &= \frac{A_{21} + B_{21}\vec{J} + C_{21}}{\frac{g_2}{g_1}C_{21}e^{-h\nu/k_BT} + \frac{g_2}{g_1}B_{21}\vec{J}}\hspace{20pt}\textrm{(using\hspace{4pt}eq.\ref{eq:ein2} and \ref{eq:ein3})}\\
-    \Leftrightarrow \frac{n_1}{n_2}\frac{g_2}{g_1} - 1 &= \frac{A_{21} + B_{21}\vec{J} + C_{21}}{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}} - \frac{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}}{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}}\\
-      &= \frac{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}}.\\
+    n_1(C_{12} + B_{12}\overline{J}) &= n_2(A_{21} + B_{21}\overline{J} + C_{21})\\
+    \Leftrightarrow \frac{n_1}{n_2} &= \frac{A_{21} + B_{21}\overline{J} + C_{21}}{C_{12} + B_{12}\overline{J}}\\
+    &= \frac{A_{21} + B_{21}\overline{J} + C_{21}}{\frac{g_2}{g_1}C_{21}e^{-h\nu/k_BT} + \frac{g_2}{g_1}B_{21}\overline{J}}\hspace{20pt}\textrm{(using\hspace{4pt}eq.\ref{eq:ein2} and \ref{eq:ein3})}\\
+    \Leftrightarrow \frac{n_1}{n_2}\frac{g_2}{g_1} - 1 &= \frac{A_{21} + B_{21}\overline{J} + C_{21}}{C_{21}e^{-h\nu/k_BT} + B_{21}\overline{J}} - \frac{C_{21}e^{-h\nu/k_BT} + B_{21}\overline{J}}{C_{21}e^{-h\nu/k_BT} + B_{21}\overline{J}}\\
+      &= \frac{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}{C_{21}e^{-h\nu/k_BT} + B_{21}\overline{J}}.\\
   \end{split}
 \end{equation*}
 
@@ -363,18 +363,18 @@ The general expression for the line source function is equation \ref{eq:linesour
 \begin{equation*}
   \centering
   \begin{split}
-    S_L &= \frac{2h\nu^3}{c^2}(\frac{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}})^{-1}\\
-    &= \frac{2h\nu^3}{c^2}\frac{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}}{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}\\
-    &= \frac{A_{21}}{B_{21}}\frac{C_{21}e^{-h\nu/k_BT} + B_{21}\vec{J}}{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}\hspace{20pt}\textrm{(using eq. \ref{eq:ein1})}\\
-    &= \frac{\frac{C_{21}}{B_{21}}e^{-h\nu/k_BT} + \vec{J}}{1 + \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})}\\
-    &= \frac{\vec{J}+ \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})B_\nu}{1 + \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})}\\
+    S_L &= \frac{2h\nu^3}{c^2}(\frac{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}{C_{21}e^{-h\nu/k_BT} + B_{21}\overline{J}})^{-1}\\
+    &= \frac{2h\nu^3}{c^2}\frac{C_{21}e^{-h\nu/k_BT} + B_{21}\overline{J}}{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}\\
+    &= \frac{A_{21}}{B_{21}}\frac{C_{21}e^{-h\nu/k_BT} + B_{21}\overline{J}}{A_{21} + C_{21}(1-e^{-h\nu/k_BT})}\hspace{20pt}\textrm{(using eq. \ref{eq:ein1})}\\
+    &= \frac{\frac{C_{21}}{B_{21}}e^{-h\nu/k_BT} + \overline{J}}{1 + \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})}\\
+    &= \frac{\overline{J}+ \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})B_\nu}{1 + \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})}\\
   \end{split}
 \end{equation*}
 
 We now define $\epsilon' = \frac{C_{21}}{A_{21}}(1-e^{-h\nu/k_BT})$, so equation \ref{eq:linesourcefunc} becomes equation \ref{eq:finalS_L}.
 \begin{equation}
   \label{eq:finalS_L}
-  S_L = \frac{\vec{J} + \epsilon'B_\nu}{1+\epsilon'}
+  S_L = \frac{\overline{J} + \epsilon'B_\nu}{1+\epsilon'}
 \end{equation}
 
 And if we define $\epsilon$ from equation \ref{eq:epsilon},
@@ -386,7 +386,7 @@ And if we define $\epsilon$ from equation \ref{eq:epsilon},
 we obtain equation \ref{eq:finalS_LV2}, which is our final result
 \begin{equation}
   \label{eq:finalS_LV2}
-  S_L = (1-\epsilon)\vec{J} + \epsilon B_\nu.
+  S_L = (1-\epsilon)\overline{J} + \epsilon B_\nu.
 \end{equation}
 
 We can also rewrite $\epsilon$ as a function of the Einstein coefficients and Planck's function,
@@ -462,15 +462,15 @@ We also need the source function equation, which is equation \ref{eq:linesourcef
 
 \begin{equation}
   \label{eq:uprate}
-  n_l R_{lu} = n_l B_{lu} \vec{J_{\nu0}}.
+  n_l R_{lu} = n_l B_{lu} \overline{J_{\nu0}}.
 \end{equation}
 
 \noindent We get :
 \begin{equation*}
   \centering
   \begin{split}
-      n_l R_{lu} &= n_l B_{lu} \vec{J_{\nu0}}\\
-    \Leftrightarrow \frac{R_{lu}}{B_{lu}} &= \vec{J_{\nu0}}
+      n_l R_{lu} &= n_l B_{lu} \overline{J_{\nu0}}\\
+    \Leftrightarrow \frac{R_{lu}}{B_{lu}} &= \overline{J_{\nu0}}
   \end{split}
 \end{equation*}
 
@@ -480,7 +480,7 @@ We also need the source function equation, which is equation \ref{eq:linesourcef
   \caption{Planck function, 2-level source function and mean intensity for the CaII K line in brightness units (K) as a function of height (km).}
   \label{fig:part4_3plot}
 \end{figure}
-Figure \ref{fig:part4_3plot} shows the Planck function $B_\nu$ (green), the source function of the Ca II K line $S_\nu$ (red) and the mean intensity $\vec{J}_{\nu_0}$ (dotted blue) in brightness units as a function of height. We can see that bellow about 700 km, both the source function and mean intensity are equal to the source function, while above it, they both become smaller than the Planck function and remain equal.
+Figure \ref{fig:part4_3plot} shows the Planck function $B_\nu$ (green), the source function of the Ca II K line $S_\nu$ (red) and the mean intensity $\overline{J}_{\nu_0}$ (dotted blue) in brightness units as a function of height. We can see that bellow about 700 km, both the source function and mean intensity are equal to the source function, while above it, they both become smaller than the Planck function and remain equal.
 
 The line source function shown in figure \ref{fig:part4_2plot3} is non-LTE, as it follows the source function and not the Planck function. The Eddington-Barbier approximation is that the emergent intensity is equal to the source function at an optical depth equal to the angle at which we are looking into the star. In most cases, both are taken to be 1. We can see when comparing the intensity in this plot, and $B_\nu$ and $S_L$ in \ref{fig:part4_3plot} that the shape of the line resembles $S_L$ more. The centre originates from close to the surface because the absorption is highest, while the wings where the absorption is lowest originate from much deeper. It is always equal to the source function at $\tau_\nu = 1$. We can see that the source function decreases close to the surface, before there is a small bump deeper in the star, and it increases towards deeper depths. That is what the line profile shows. It is at its lowest in the centre, shows a small bump at the beginning of the wings, before increasing again slowly. The rest of the line follows the absorption profile.
 
@@ -848,36 +848,36 @@ Starting from equation \ref{eq:Imunu},
 \noindent equation \ref{eq:SL},
 \begin{equation}
   \label{eq:SL}
-  S_L = (1-\epsilon)\vec{J} + \epsilon \vec{B},
+  S_L = (1-\epsilon)\overline{J} + \epsilon B,
 \end{equation}
 
 \noindent and equation \ref{eq:JfromI},
 
 \begin{equation}
   \label{eq:JfromI}
-  \vec{J} = \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu I_{\mu\nu} \mathrm{d}\nu \mathrm{d}\mu,
+  \overline{J} = \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu I_{\mu\nu} \mathrm{d}\nu \mathrm{d}\mu,
 \end{equation}
 
-\noindent we can derive a new equation for $S_L$ which takes into account all three of these new more complex definitions which include a background continuum. Starting from the equations for $\vec{J}$ and $I_{\mu\nu}$.
+\noindent we can derive a new equation for $S_L$ which takes into account all three of these new more complex definitions which include a background continuum. Starting from the equations for $\overline{J}$ and $I_{\mu\nu}$.
 
 \begin{equation*}
   \centering
   \begin{split}
-    \vec{J} &= \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu I_{\mu\nu} \mathrm{d}\nu \mathrm{d}\mu\\
+    \overline{J} &= \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu I_{\mu\nu} \mathrm{d}\nu \mathrm{d}\mu\\
     &= \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{rS_c + \psi_\nu S_L}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu\\
     &= \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu (\Lambda_{\mu\nu}[\frac{rS_c}{r + \psi_\nu}] + \Lambda_{\mu\nu}[\frac{\psi_\nu S_L}{r + \psi_\nu}]) \mathrm{d}\nu \mathrm{d}\mu\\
     &= \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{rS_c}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu + \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{\psi_\nu S_L}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu
   \end{split}
 \end{equation*}
 
-\noindent We call this second part $\vec{\Lambda}[S_L]$, and plug both parts into the eq. \ref{eq:SL} :
+\noindent We call this second part $\overline{\Lambda}[S_L]$, and plug both parts into the eq. \ref{eq:SL} :
 
 \begin{equation*}
   \centering
   \begin{split}
-    S_L &= (1-\epsilon)\vec{J} + \epsilon\vec{B}\\
-    & = (1-\epsilon)(\vec{\Lambda}[S_L] + \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{rS_c}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu) + \epsilon \vec{B}\\
-    &= (1-\epsilon)\vec{\Lambda}[S_L] + \frac{1}{2}(1-\epsilon)\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{rS_c}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu + \epsilon \vec{B}
+    S_L &= (1-\epsilon)\overline{J} + \epsilon B\\
+    & = (1-\epsilon)(\overline{\Lambda}[S_L] + \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{rS_c}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu) + \epsilon B\\
+    &= (1-\epsilon)\overline{\Lambda}[S_L] + \frac{1}{2}(1-\epsilon)\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{rS_c}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu + \epsilon B
   \end{split}
 \end{equation*}
 
@@ -886,8 +886,8 @@ Starting from equation \ref{eq:Imunu},
 \begin{equation*}
   \centering
   \begin{split}
-    S_L &= (1-\epsilon)\vec{\Lambda}[S_L] + \frac{1}{2}(1-\epsilon)\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{rS_c}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu + \epsilon \vec{B}\\
-    &= (1-\epsilon)\vec{\Lambda}[S_L] + S_0\\
+    S_L &= (1-\epsilon)\overline{\Lambda}[S_L] + \frac{1}{2}(1-\epsilon)\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu \Lambda_{\mu\nu}[\frac{rS_c}{r + \psi_\nu}] \mathrm{d}\nu \mathrm{d}\mu + \epsilon B\\
+    &= (1-\epsilon)\overline{\Lambda}[S_L] + S_0\\
   \end{split}
 \end{equation*}
 
@@ -909,7 +909,7 @@ This line profile is shown in figure \ref{fig:part8_plot}, along with a zoom in 
   \label{fig:part8_plot2}
 \end{figure}
 
-The curve of $S_L$, $\vec{J}_\nu$ and $B_\nu$ as a function of height in the atmosphere are shown in figure \ref{fig:part8_plot2}. The thermalisation depth is the depth at which $S_L$ is no longer equal to $B_\nu$, and this happens at $\tau_{\nu} = 10^5$. Both the line profile and source function made by this model correspond much more closely to the results observed in 4.2 than those made in 7.7. It is more angular, but that is easily explained by a difference in resolution between the models.
+The curve of $S_L$, $\overline{J}_\nu$ and $B_\nu$ as a function of height in the atmosphere are shown in figure \ref{fig:part8_plot2}. The thermalisation depth is the depth at which $S_L$ is no longer equal to $B_\nu$, and this happens at $\tau_{\nu} = 10^5$. Both the line profile and source function made by this model correspond much more closely to the results observed in 4.2 than those made in 7.7. It is more angular, but that is easily explained by a difference in resolution between the models.
 
 \pagebreak
 \printbibliography

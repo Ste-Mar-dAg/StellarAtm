@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.21)  17 JUN 2026 13:16
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.21)  17 JUN 2026 13:37
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -638,11 +638,11 @@ Package pdftex.def Info: images/part2_t500Vz.pdf  used on input line 49.
 [1
 
 {C:/Users/User/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map} <./images/part2_t500Vz.pdf>]
-<images/part2_mfpVz.pdf, id=196, 416.74884pt x 312.02145pt>
+<images/part2_mfpVz.pdf, id=196, 411.73009pt x 312.02145pt>
 File: images/part2_mfpVz.pdf Graphic file (type pdf)
 <use images/part2_mfpVz.pdf>
 Package pdftex.def Info: images/part2_mfpVz.pdf  used on input line 72.
-(pdftex.def)             Requested size: 437.50787pt x 327.58456pt.
+(pdftex.def)             Requested size: 437.50787pt x 331.5648pt.
  [2 <./images/part2_mfpVz.pdf>]
 <images/part2_TVzett500.pdf, id=239, 411.73009pt x 340.80084pt>
 File: images/part2_TVzett500.pdf Graphic file (type pdf)
@@ -925,7 +925,7 @@ Here is how much of TeX's memory you used:
  1141 hyphenation exceptions out of 8191
  63i,20n,69p,1888b,5052s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on main.pdf (35 pages, 872869 bytes).
+Output written on main.pdf (35 pages, 872968 bytes).
 PDF statistics:
  1981 PDF objects out of 2073 (max. 8388607)
  158 named destinations out of 1000 (max. 500000)
