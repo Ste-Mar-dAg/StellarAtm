@@ -1,9 +1,12 @@
-import matplotlib.pyplot as plt
-from Exercice4.FALC_Constants import *
+import sys
 
-from Exercice2.LoadFALC_Constants import falc
-from Exercice4.ex4_3 import SL_CaII
-from Exercice4.ex4_4 import vertint
+import matplotlib.pyplot as plt
+from FALC_Constants import *
+
+sys.path.append("C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Code\\Exercice2")
+from LoadFALC_Constants import falc
+from ex4_3 import SL_CaII
+from ex4_4 import vertint
 
 # 4.5 - The Eddington-Barbier approximation
     # Source function
@@ -21,7 +24,6 @@ ax1.plot(falc_CaII.wavelength*lam_div, falc_CaII.I, color = "green", label = "Li
 
 ax1.set_xlabel("Wavelength (nm)")
 ax1.set_ylabel(r"Intensity ($W m^{-2}sr^{-1}Hz^{-1}$)")
-ax1.set_title("Line profile and source function of the CaII line")
 ax1.legend()
 ax1.grid(alpha=0.3)
 
@@ -31,7 +33,6 @@ ax2.plot(falc_CaII.wavelength*lam_div, falc_CaII.I, color = "green", label = "Li
 
 ax2.set_xlabel("Wavelength (nm)")
 ax2.set_ylabel(r"Intensity ($W m^{-2}sr^{-1}Hz^{-1}$)")
-ax2.set_title("Line profile and source function of the CaII line")
 ax2.set_xlim(393.375, 393.575)
 ax2.set_ylim(0,0.75e-8)
 ax2.legend()
@@ -53,7 +54,6 @@ mask = (newtau_scale > 0.1) & (newtau_scale < 3)
 ax3.plot(newtau_scale[mask], SL_CaII[mask], color = "red", label = "Line source function")
 ax3.set_xlabel("Optical depth")
 ax3.set_ylabel(r"Source function ($W m^{-2}sr^{-1}Hz^{-1}$)")
-ax3.set_title("Line source function VS optical depth at the line center")
 ax3.grid(alpha=0.3)
 
 fig7.savefig(imagepath+"part_4IVtau.pdf", dpi=300, bbox_inches="tight")

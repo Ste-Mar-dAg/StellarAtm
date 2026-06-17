@@ -70,10 +70,9 @@ ax10.text(1000, 4e-3, "Chromosphere", color="blue")
 ax10.text(2150, 4e-3, "TR", color="red")
 
 ax10.set_yscale("log")
-ax10.set_xlabel(r"Height (Km)")
-ax10.set_ylabel(r"Population density ($m^{-3})", wrap=True)
-ax10.set_title(r"Population density ($m^{-3}) of different energy levels of Hydrogen and electron density as a function of height (Km) within LTE and non-LTE", wrap=True)
-ax10.legend(bbox_to_anchor=(1.05, 0.75))
+ax10.set_xlabel(r"Height (km)")
+ax10.set_ylabel(r"Population density ($m^{-3}$)", wrap=True)
+ax10.legend(ncol=3, bbox_to_anchor=(0.88, -0.15))
 ax10.grid(alpha=0.5)
 
 fig8.savefig(imagepath+"part2_poplevelwHminVz.pdf", bbox_inches = "tight", dpi=300)
@@ -109,7 +108,6 @@ ax11.plot(lam, ext_coeff[71], "--", color = "black", label ="Total")
 ax11.grid(alpha=0.3)
 ax11.set_xlabel("Wavelength (nm)")
 ax11.set_ylabel("Extinction coefficient")
-ax11.set_title("Extinction coefficient as a function of wavelength (nm) at depth point 71 (=1km) and 40 (=1454km)", wrap=True)
 
 ax12.plot(lam, alpha_hbf[0, 40], color="red", label = "Extinction")
 ax12.plot(lam, alpha_hbf[1, 40], color="blue", label = "H-, bf")
@@ -161,15 +159,13 @@ for i in range(tau.shape[1]):
 fig10, (ax13, ax14) = plt.subplots(2,1, sharex=True)
 
 ax13.plot(lam, wavz/z_div, color = "blue")
-ax13.set_ylabel("Height (Km)")
+ax13.set_ylabel("Height (km)")
 ax13.grid(alpha=0.3)
 
 ax14.plot(lam, wavT, color = "red")
 ax14.set_xlabel("Wavelength (nm)")
 ax14.set_ylabel("Temperature (K)")
 ax14.grid(alpha=0.3)
-
-ax13.set_title(r"Height (m) and Temperature (K) at which $\tau_nu=1$ as a function of wavelengths (nm)", wrap = True)
 
 fig10.savefig(imagepath+"part2_zandT(tau=1)Vlam.pdf", dpi = 300)
 
@@ -190,20 +186,7 @@ def Planck(lam, T, c, h, k_B):
 
     #Planck's function
         #split in smaller part to avoid overflow
-    a = nu**3
-    b = (2 * h) / (c**2)
-
-        # the exponential is most complex
-        # but at high x, 1/(e^x-1) ~ e^(-x)
-    kBT = k_B*T
-    hnu = h * nu
-    x = hnu/kBT
-
-    d = np.zeros(np.shape(lam))
-    d =  1 / np.expm1(x)
-
-    B_nu = (a * b * d)*c   # -> put back into wavelength
-    
+    B_nu = ((2 * h * nu**3) / (c**2)) * (1/np.expm1((h*nu)/(k_B*T)))
     return B_nu
 
         #emergent Intensity for mu=1
@@ -217,14 +200,13 @@ fig11, (ax15, ax16, ax17) = plt.subplots(3,1, sharex=True)
 ax15.plot(lam, I_0, color="green")
 
         #indicate Balmer jump
-rect = patches.Rectangle((0.25e-6, 5), 0.25e-6, 5, linewidth=1, edgecolor='r', 
+rect = patches.Rectangle((0.25e-6, 0.15e-7), 0.2e-6, 0.2e-7, linewidth=1, edgecolor='r', 
                               facecolor='none', label="Balmer jump")
 ax15.add_patch(rect)
 
-ax15.set_ylabel(r"Emergent intensity ($W m^{-2}sr^{-1}Hz^{-1}$)", wrap=True)
+ax15.set_ylabel(r"Emergent intensity ($W m^{-2} sr^{-1} Hz^{-1}$)", wrap=True)
 ax16.yaxis.set_label_position("right")
 ax15.grid(alpha=0.3)
-ax15.set_title(r"Intensity (W/m^2) at the surface of the star and temperature (K) and height (Km) at which $\tau_\nu=1$")
 ax15.legend(loc="upper right")
 
     #temperature
@@ -235,7 +217,7 @@ ax16.grid(alpha=0.3)
 
     #height
 ax17.plot(lam, wavz/z_div, color="blue")
-ax17.set_ylabel("Height (Km)")
+ax17.set_ylabel("Height (km)")
 ax16.yaxis.set_label_position("right")
 ax17.grid(alpha=0.3)
 ax17.set_xlabel("Wavelength (m)")

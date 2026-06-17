@@ -8,10 +8,9 @@ ax.grid(alpha=0.3)
 ax.set_yscale("log")
 ax.set_xlabel(r"Height (km)")
 ax.set_ylabel(r"Optical depth at $\lambda = 500 nm$")
-ax.set_title(r"Optical depth at $\lambda = 500 nm$ ($\tau_{500}$) as a function of height (z, km)")
 
 fig.savefig(imagepath+"part2_t500Vz.pdf", bbox_inches = "tight", dpi = 300)
 
     # Height at which tau_500 = 1
-tau_1 = np.interp(1, falc.z, falc.t500)
+tau_1 = np.interp(1, (falc.z/z_div)[::-1], falc.t500[::-1])
 print(f"z = {tau_1}")

@@ -10,9 +10,8 @@ fig5, ax7 = plt.subplots(1,1)
 ax7.plot(falc.z/z_div, ratio, color="lightblue")
 ax7.grid(alpha=0.3)
 ax7.set_yscale("log")
-ax7.set_xlabel(r"Height (Km)")
+ax7.set_xlabel(r"Height (km)")
 ax7.set_ylabel(r"Ratio $\frac{m_Hn^{total}_H}{\rho}$")
-ax7.set_title(r"Ratio $\frac{m_Hn^{total}_H}{\rho}$ as a function of height (z)")
 
 fig5.savefig(imagepath+"part2_ratioVz.pdf", bbox_inches = "tight", dpi=300)
 
@@ -42,10 +41,9 @@ ax8.text(2150, 4e6, "TR", color="red")
 
 
 ax8.set_yscale("log")
-ax8.set_xlabel(r"Height (Km)")
+ax8.set_xlabel(r"Height (km)")
 ax8.set_ylabel(r"Population density ($m^{-3}$)", wrap=True)
-ax8.set_title(r"Population density ($m^{-3}$) of different energy levels of Hydrogen and electron density as a function of height (Km)", wrap=True)
-ax8.legend(bbox_to_anchor=(1.05, 0.75))
+ax8.legend(ncol=2, bbox_to_anchor=(0.88, -0.15))
 ax8.grid(alpha=0.5)
 
 fig6.savefig(imagepath+"part2_poplevelrhoVz.pdf", bbox_inches = "tight", dpi=300)

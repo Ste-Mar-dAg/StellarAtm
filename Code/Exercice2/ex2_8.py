@@ -39,10 +39,9 @@ ax9.text(2150, 1e13, "TR", color="red")
 
 
 ax9.set_yscale("log")
-ax9.set_xlabel(r"Height (Km)")
+ax9.set_xlabel(r"Height (km)")
 ax9.set_ylabel(r"Population density ($m^{-3}$)", wrap=True)
-ax9.set_title(r"Population density ($m^{-3}$) of different energy levels of Hydrogen and electron density as a function of height (Km) within LTE and non-LTE", wrap=True)
-ax9.legend(bbox_to_anchor=(1.05, 0.75))
+ax9.legend(ncol = 3, bbox_to_anchor=(0.88, -0.15))
 ax9.grid(alpha=0.5)
 
 fig7.savefig(imagepath+"part2_poplevelrhoLTEnonLTEVz.pdf", bbox_inches = "tight", dpi=300)

@@ -6,15 +6,12 @@ from ex5_3 import lambda_matrix
 
 n = 61
 tau = np.logspace(-4, 2, n)
-epsilon = 1e-4
+epsilon = 1e-8
 
 Lambda = lambda_matrix(tau)
 F = (1 - epsilon) * Lambda
 lam = np.linalg.eigvals(F)
-print(np.max(lam))
 
 nb_iter = np.log(1e-3)/np.log(1-epsilon)
-print(nb_iter)
 
 corr = (1-epsilon)/(1-(1-epsilon))
-print(corr)

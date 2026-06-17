@@ -32,12 +32,10 @@ Lambda = lambda_matrix(tau)
 #Plot
 fig, ax = plt.subplots(1,1)
 
-img = ax.imshow(Lambda, cmap="viridis")
-ax.set_ylabel(r"$\tau$")
-
-#With the right labels
-ax.set_yticks(np.linspace(0, n-1, 5))
-ax.set_yticklabels([f"{i:2e}" for i in np.logspace(np.log10(tau[0]), np.log10(tau[-1]), 5)])
+img = ax.imshow(np.log10(Lambda), cmap = "viridis", aspect='auto', origin='upper',
+               extent=(np.log10(tau[0]), np.log10(tau[-1]), np.log10(tau[-1]), np.log10(tau[0])))
+ax.set_ylabel(r"$\log(\tau_i)$")
+ax.set_xlabel(r"$\log(\tau_j)$")
 
 fig.colorbar(img, ax=ax)
 fig.savefig(imagepath+"part_5Lammatrix.pdf", dpi=300, bbox_inches="tight")

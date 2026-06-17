@@ -1,9 +1,10 @@
+import sys
 import numpy as np
 import matplotlib.pyplot as plt
 
+sys.path.append("C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Code\\Exercice2")
 from FALC_Constants import *
-
-from Exercice2.LoadFALC_Constants import falc
+from LoadFALC_Constants import falc
 
 
 # 4.3 - The source function
@@ -32,7 +33,6 @@ def S_L(lam, n, lstgs, light, h):
 
     nu = light/lam
     S_L = ((2*h*(nu**3))/(light**2))*1/((n[:,0]/n[:,1])*(lstgs[1]/lstgs[0]) - 1)
-
     return S_L
 
 def J(R_lu, B_lu):
@@ -66,10 +66,9 @@ J0 = J(falc_CaII.r[:,0,1], B_lu)
 invJ0 = invplanck(line_center, J0, light, h, k_B)
         
         #plot
-ax1.plot(falc.z/z_div, invJ0, "--", color = "blue", label = r"$J_{\nu0}$")
+ax1.plot(falc.z/z_div, invJ0, "--", color = "blue", label = r"Mean intensity")
 
-ax1.set_title("Temperature versus height for differently calculated intensities")
-ax1.set_xlabel("Height (Km)")
+ax1.set_xlabel("Height (km)")
 ax1.set_ylabel("Temperature (K)")
 ax1.set_ylim(1000, 11000)
 ax1.legend()

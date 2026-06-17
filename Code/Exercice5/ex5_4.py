@@ -22,7 +22,7 @@ ax1.plot(tau, J, color = "green", label="J")
 ax1.plot(tau, B, color = "blue", label="B")
 
 ax1.set_xlabel("Optical depth")
-ax1.set_ylabel("Intensity")
+ax1.set_ylabel("Intensity ($W m^{-2}sr^{-1}Hz^{-1}$)")
 ax1.set_xscale("log")
 ax1.set_yscale("log")
 ax1.grid(alpha=0.5)
@@ -33,7 +33,7 @@ fig1.savefig(imagepath+"part_5SJBVtau.pdf", dpi=300, bbox_inches="tight")
 
 #########################################################################
 
-epsilon = [1, 1e-2, 1e-4, 1e-6, 1e-8]
+epsilon = [1e-2, 1e-4, 1e-6, 1e-8]
 tau = np.logspace(-3, 5, n)
 fig2, ax2 = plt.subplots(1,1)
 for e in epsilon:
@@ -42,7 +42,7 @@ for e in epsilon:
 
 ax2.plot(tau, B, "black", label="B")
 ax2.set_xlabel("Optical depth")
-ax2.set_ylabel("Intensity")
+ax2.set_ylabel("Intensity ($W m^{-2}sr^{-1}Hz^{-1}$)")
 ax2.set_xscale("log")
 ax2.set_yscale("log")
 ax2.legend()

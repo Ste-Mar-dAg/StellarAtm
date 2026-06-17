@@ -9,9 +9,8 @@ fig3, ax4 = plt.subplots(1,1)
 ax4.plot(falc.z/z_div, falc.rho, color = "black")
 ax4.grid(alpha = 0.3)
 ax4.set_yscale("log")
-ax4.set_xlabel(r"Height (Km)")
+ax4.set_xlabel(r"Height (km)")
 ax4.set_ylabel(r"Mass density (kg/$m^{3}$)")
-ax4.set_title(r"Mass density (kg/$m^{3}$) as a function of height (Km) and log optical depth at 500 nm")
 
     #second axis
 ax5 = ax4.twiny()
