@@ -38,7 +38,7 @@
 \begin{document}
 \maketitle
 
-The code for this report, the LAtex version and all the figures are available \href{https://github.com/AlbanSMA/StellarAtm}{here}. Figures which might not yet be in the right place are mentioned in the section to which they belong.
+The code for this report, the LAtex version and all the figures are available \href{https://github.com/AlbanSMA/StellarAtm}{here}.
 
 \setcounter{section}{1}
 \section{A plane-parallel model of the solar atmosphere}
@@ -51,7 +51,7 @@ The code for this report, the LAtex version and all the figures are available \h
     \label{fig:part2_1plot}
 \end{figure}
 
-\noindent The optical depth as a function of a small length $\mathrm{d}s$ is given by the formula \ref{eq:dtaunu}: 
+\noindent The optical depth as a function of a small length $\mathrm{d}s$ is given by equation \ref{eq:dtaunu}: 
 \begin{equation}
   \label{eq:dtaunu}
   \mathrm{d}\tau_\nu = \alpha_\nu \mathrm{d}s.
@@ -70,7 +70,7 @@ The code for this report, the LAtex version and all the figures are available \h
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part2_mfpVz.pdf}
-  \caption{Mean free path of $\lambda$ = 500 nm photons as a function of height (km) in the solar atmosphere model FALC}
+  \caption{Mean free path of $\lambda$ = 500 nm photons as a function of height (km) in the solar atmosphere model FALC.}
   \label{fig:part2_2plot}
 \end{figure}
 
@@ -102,7 +102,7 @@ The temperature as a function of both height and $\log\tau_{500}$ in the solar a
   \label{fig:part2_4plot}
 \end{figure}
 
-The figure showing the mass density as a function of both height and $\log(\tau_{500})$ is figure \ref{fig:part2_4plot}. The factor between the mass density at $z=0$ km and $z=2000$ km is of $1.3\cdot 10^7$. The density at $z=0$ is $3.1\cdot 10^{-4}\hspace{3pt}kg\cdot m^{-3}$, while the density at sea level on Earth is $1.2250\hspace{3pt}kg\cdot m^{-3}$ \parencite{noauthor_density_2026}. So the solar atmosphere at $z=0$ km is much less dense than the earth atmopshere at sea level, by a factor of nearly $10^{-4}$.
+The figure showing the mass density as a function of both height and $\log(\tau_{500})$ is figure \ref{fig:part2_4plot}. The factor between the mass density at $z=0$ km and $z=2000$ km is of $1.3\cdot 10^7$. The density at $z=0$ is $3.1\cdot 10^{-4}\hspace{3pt}kg\cdot m^{-3}$, while the density at sea level on Earth is $1.2250\hspace{3pt}kg\cdot m^{-3}$ \parencite{noauthor_density_2026}. So the solar atmosphere at $z=0$ km is much less dense than the earth atmosphere at sea level, by a factor of nearly $10^{-4}$.
 
 
 \subsection{The scale height}
@@ -142,7 +142,7 @@ from the equation of hydrostatic equilibrium (eq. \ref{eq:hydrostat}),
 
 \noindent The non-constant mean particular mass shown in fig. \ref{fig:part2_5plot} can be found from the particle density of hydrogen in the FALC model, which is given as a 2D array. The first dimension is the height in the atmosphere, and the second dimension is the different energy states of the hydrogen atom, the last being the ionised state.
 
-The assumption of an isothermal hydrostatic atmosphere is a good assumption in the photosphere and chromosphere because as we can see in figure \ref{fig:part2_3plot} and \ref{fig:part2_4plot}, the temperature and mass density do not vary much, or very smoothly, in these regions. The scale height gets much larger in the transition region because the temperature is much larger and both it and the mass density vary more there. In that part, an isothermal hydrostatic atmosphere is no longer a reasonable assumption. As a comparison with the Earth, the scale height in our atmosphere ranges from 6 to 8.5 km depending on the temperature of the air \parencite{noauthor_scale_2026}. This is much smaller than the scale height in the solar atmosphere.
+The assumption of an isothermal hydrostatic atmosphere is a good assumption in the photosphere and chromosphere because as we can see in figure \ref{fig:part2_3plot}, the temperature does not vary by much, or very smoothly, in these regions. The scale height gets much larger in the transition region because the temperature also does. Both it and the mass density vary more in that region. An isothermal hydrostatic atmosphere is no longer a reasonable assumption there because of this. As a comparison with the Earth, the scale height in our atmosphere ranges from 6 to 8.5 km depending on the temperature of the air \parencite{noauthor_scale_2026}. This is much smaller than the scale height in the solar atmosphere which varies between $10^5$ and $10^7$ as we can see on figure \ref{fig:part2_5plot}.
 
 
 \subsection{Mass fraction of hydrogen}
@@ -154,18 +154,18 @@ The assumption of an isothermal hydrostatic atmosphere is a good assumption in t
   \label{fig:part2_6plot}
 \end{figure}
 
-The ratio shown by figure \ref{fig:part2_6plot} is the ratio between the mass density of hydrogen and the total mass density, as a function of height. It should be more or less constant, as most of the mass density in these layers should be hydrogen. We can see when looking at the plot \ref{fig:part2_6plot} that this is indeed the case, as it varies by less than $10^{-6}$ over the height of the atmosphere.
+The ratio shown by figure \ref{fig:part2_6plot} is the ratio between the mass density of hydrogen and the total mass density, as a function of height. It should be more or less constant, as most of the mass density in these layers should be hydrogen. We can see from fig. \ref{fig:part2_6plot} that this is indeed the case, as it varies by less than $10^{-6}$ over the height of the atmosphere.
 
 \subsubsection{Population density of hydrogen and electrons}
 
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part2_poplevelrhoVz.pdf}
-  \caption{Population density ($m^{-3}$) of energy levels $n=1$ (red), $n=2$ (green) and $n=6$ (blue) of hydrogen and electron density (black) as a function of height in the FALC solar atmosphere model.}
+  \caption{Population density ($m^{-3}$) of energy levels $n=1$ (red), $n=2$ (green) and $n=6$ (blue) of hydrogen and electron density (black) as a function of height (km) in the FALC solar atmosphere model.}
   \label{fig:part2_6plot2}
 \end{figure}
 
-Figure \ref{fig:part2_6plot2} shows the population density in the solar atmopshere of the hydrogen energy levels 1, 2 and 6, along with the electron density. We can see on this plot that the population density of the energy level n=2 is much lower than that of n=1. This is due to the difference between the energies of level 2 and 1, as that of level 2 is much higher. As we can see in the Boltzmann equation (eq. \ref{eq:boltz1}), the population density of a level is inversly proportional to this difference. Because the jump in energy is so large, most of the hydrogen atoms at these temperatures remain at level 1.
+Figure \ref{fig:part2_6plot2} shows the population density in the solar atmosphere of the hydrogen energy levels 1, 2 and 6, along with the electron density. We can see on this plot that the population density of the energy level n=2 is much lower than that of n=1. This is due to the difference between the energies of level 2 and 1, as that of level 2 is much higher. As we can see in the Boltzmann equation (eq. \ref{eq:boltz1}), the population density of a level is inversely proportional to this difference. Because the jump in energy is so large, most of the hydrogen atoms at these temperatures remain in level 1.
 
 \begin{equation}
 \label{eq:boltz1}
@@ -178,7 +178,7 @@ The population density of level 1 and 6 are explainable through the Saha equatio
 \frac{n_{i+1}}{n_i} = \frac{1}{n_e}\frac{2U_{i+1}}{U_i}(\frac{2\pi m_ek_BT}{h^2})^{3/2}\hspace{3pt}e^{-(E_{i+1}-E_i)/k_BT},
 \end{equation}
 
-The Saha equation is the ratio between the density of ionised levels and the first level of energy of an atom. The variables are the density of electron, the multiplicity of the levels and their energy, and the temperature. As the multiplicity of the levels and their energy depend only on the levels and not the surrounding conditions, and the electron density does not influence the amount of ionised atoms but is only a consequence, the temperature is the main influence on their presence. We can see by comparing figures \ref{fig:part2_6plot} and \ref{fig:part2_3plot} that the population of the ionised level, level 6, follows the temperature curve quite closely, while that of level 1 seems much less closely related. The ionisation energy of hydrogen is such that at the temperatures found in this atmosphere, the conditions which lead to the presence or absence of ionised hydrogen vary closely with the temperature.
+\noindent The Saha equation is the ratio between the density of ionised levels and the ground level of an atom. The variables are the density of electrons, the multiplicity of the levels and their energy, and the temperature. As the multiplicity of the levels and their energy depend only on the levels and not the surrounding conditions, and the electron density does not influence the amount of ionised atoms but is only a consequence, the temperature is the main influence on their presence. We can see by comparing figures \ref{fig:part2_6plot} and \ref{fig:part2_3plot} that the population of the ionised level, level 6, follows the temperature curve quite closely, while that of level 1 seems much less closely related. The ionisation energy of hydrogen is such that at the temperatures found in this atmosphere, the conditions which lead to the presence or absence of ionised hydrogen vary with the temperature.
 
 Between $z=0$ km and $z=500$ km, the electron population density is higher than that of the proton density because other atoms are ionised in this region. As they have more electrons, they do not count toward the proton density as hydrogen does.
 
@@ -188,11 +188,11 @@ Between $z=0$ km and $z=500$ km, the electron population density is higher than 
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part2_poplevelrhoLTEnonLTEVz.pdf}
-  \caption{Population density ($m^{-3}$) of energy levels $n=1$ and $n=6$ of hydrogen and electron density as a function of height (km) in the solar atmosphere within both LTE and non-LTE conditions}
+  \caption{Population density ($m^{-3}$) of energy levels $n=1$ and $n=6$ of hydrogen and electron density as a function of height (km) in the solar atmosphere within both LTE and non-LTE conditions.}
   \label{fig:part2_8plot2}
 \end{figure}
 
-We can see in figure \ref{fig:part2_8plot2} that the proton density in the LTE model (in red) is larger than the electron density, in the chromosphere. This proton density is calculated from the Saha equation. The main variables in this equation (eq. \ref{eq:saha}) are the electron density and the temperature. While the proton density might be balanced by other constants or the characteristics and the population of the levels in some parts, there is no actual constraint preventing it from becoming larger in some places. This is not physical because the free electrons are due to all the ionised atoms, while free protons are only due to ionised hydrogen. Thus, it should not be possible at these temperatures to have more protons than electrons. A simple way to ensure that the proton density is always lower than the electron density would be to add a condition for it when calculating the Saha equation.
+We can see in figure \ref{fig:part2_8plot2} that in the chromosphere, the proton density in the LTE model (in red) is larger than the electron density. This proton density is calculated from the Saha equation. The main variables in this equation (eq. \ref{eq:saha}) are the electron density and the temperature. While the proton density might be balanced by other constants or the characteristics and the population of the levels in some parts, there is no actual constraint preventing it from becoming larger in some places. This is not physical because the free electrons are due to all the ionised atoms, while free protons are only due to ionised hydrogen. Thus, it should not be possible at these temperatures to have more protons than electrons. A simple way to ensure that the proton density is always lower than the electron density would be to add a condition for it when calculating the Saha equation.
 
 The non-LTE and LTE populations of level 1 are also different. The rate equation for a two level hydrogen atom is equation \ref{eq:twolevrates}:
 
@@ -201,25 +201,25 @@ The non-LTE and LTE populations of level 1 are also different. The rate equation
   n_1[R_{16}(J_\nu) + C_{16}(T, n_e)] - n_6[R_{61}(T, n_e) + C_{61}(T,n_e)] = 0,
 \end{equation}
 
-where the Cs are the rates of collisional excitation ($C_{16}$) and de-excitation ($C_{61}$), and the Rs are the rates of radiative ionisation ($R_{16}$) and radiative recombination ($R_{61}$). Collisional effects are similar whether the system is considered to be in LTE or not, such that the population of a level is not affected by one or the other condition. However, the rates of radiative ionisation and radiative recombination are. The difference between them in the Wien limit is equation \ref{eq:R61-R16} \parencite{rutten_radiative_2003}. The Wien limit is reached when $h\nu >> k_BT$, which we can consider to hold in the solar atmosphere for photons capable of ionising hydrogen.
+\noindent where the Cs are the rates of collisional excitation ($C_{16}$) and de-excitation ($C_{61}$), and the Rs are the rates of radiative ionisation ($R_{16}$) and radiative recombination ($R_{61}$). Collisional effects are similar whether the system is considered to be in LTE or not, such that the population of a level is not affected by one or the other condition. However, the rates of radiative ionisation and radiative recombination are. The difference between them in the Wien limit is equation \ref{eq:R61-R16} \parencite{rutten_radiative_2003}. Wien limit holds when $h\nu >> k_BT$, which we can consider to be true in the solar atmosphere for the ionisation energy of hydrogen.
 
 \begin{equation}
   \label{eq:R61-R16}
   n_cR_{ci} - n_iR_{ic} = 4\pi n_i^{LTE}b_c\int_{\nu_0}^{\infty}\frac{\sigma_{ic}(\nu)}{h\nu}(B_\nu - \frac{b_i}{b_c}J_\nu)\mathrm{d}\nu
 \end{equation}
 
-In this equation, $b_i = n_i/n_i^{LTE}$ and $b_c = n_c/n_c^{LTE}$ are ``NLTE population departure coefficients'', and $\sigma_{ic}$ is an extinction coefficient \parencite{rutten_radiative_2003}. In LTE, $J_\nu = B_\nu$, and $n_i = n_i^{LTE}$, so the integral is zero, such that the recombination and ionisation are balanced, and we obtain the Saha equation. In NLTE, that is no longer the case, $B_\nu > J_\nu$ at depths which allow for radiative ionisation, so the integral become non-zero. The rate of ionisation is lower than the rate of recombination, such that there are more atoms remaining in level 1. In LTE, these atoms are ionised instead of recombining, which is why the population density of level 6 is higher in LTE and that of level 1 is lower.
+\noindent In this equation, $b_i = n_i/n_i^{LTE}$ and $b_c = n_c/n_c^{LTE}$ are ``NLTE population departure coefficients'', and $\sigma_{ic}$ is an extinction coefficient \parencite{rutten_radiative_2003}. In LTE, $J_\nu = B_\nu$, and $n_i = n_i^{LTE}$, so the integral is zero, such that the recombination and ionisation are balanced, and we obtain the Saha equation. In NLTE, that is no longer the case, $B_\nu > J_\nu$ at depths which allow for radiative ionisation, so the integral become non-zero. The rate of ionisation is lower than the rate of recombination, such that there are more atoms remaining in level 1. In LTE, these atoms are ionised instead of recombining, which is why the population density of level 6 is higher in LTE and that of level 1 is lower.
 
 \subsection{The continuum opacity}
 \subsubsection{The $H^-$ population}
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part2_poplevelwHminVz.pdf}
-  \caption{Population density ($m^{-3}$) of energy level $n=1$, proton density, electron density, and density of $H^-$ as a function of height (km) in the solar atmosphere within LTE and non-LTE conditions except for the $H^-$ density which is only in LTE conditions}
+  \caption{Population density ($m^{-3}$) of energy level $n=1$, proton density, electron density, and density of $H^-$ as a function of height (km) in the solar atmosphere within LTE and non-LTE conditions except for the $H^-$ density which is only in LTE conditions.}
   \label{fig:part2_9plot1}
 \end{figure}
 
-In figure \ref{fig:part2_9plot1}, we can see the $H^-$ population density in the LTE model (blue), the energy level $n=1$ population density in both NLTE and LTE conditions (red), and the proton and electron population densities (green and black) as a function of height in the atmosphere of a star. The energy necessary to form $H^-$ is lower than the energy required to reach other energy levels and to form $H^+$ ions (protons). We have seen above that at the temperatures in the star, the conditions seem right for the n=2 level and n=6 level to vary with temperature. As the $H^-$ population density curve does not vary with temperature and is much lower than the population curves of other levels, the temperature is likely too high for most of the atoms to keep a second electron, while we can see from the electron population density curve that there are enough electrons for them to bind together.
+In figure \ref{fig:part2_9plot1}, we can see the $H^-$ population density in the LTE model (dotted blue), the energy level $n=1$ population density in both NLTE and LTE conditions (red), and the proton and electron population densities (green and black) as a function of height in the atmosphere of a star. The energy necessary to form $H^-$ is lower than the energy required to reach other energy levels and to form $H^+$ ions (protons). We have seen above that at the temperatures in the star, the conditions seem right for the n=2 level and n=6 level to vary with temperature. As the $H^-$ population density curve does not vary with temperature and is much lower than the population curves of other levels, the temperature is likely too high for most of the atoms to keep a second electron, while we can see from the electron population density curve that there are enough electrons for them to bind together.
 
 Similar stars with more metal would have more free electrons due to ionised metals, which can produce more electrons than hydrogen. While there are already many available free electrons in the stellar atmosphere that are not bound into $H^-$, if the star is sun-like, the increase in electron density should still lead to a proportional increase in anions.
 
@@ -232,7 +232,7 @@ Similar stars with more metal would have more free electrons due to ionised meta
   \label{fig:part2_9plot2}
 \end{figure}
 
-Figure \ref{fig:part2_9plot2} shows the bound-free (blue) and free-free (red) extinction coefficients due to $H^-$, along with the bound-free extinction due to other atoms. They are shown for a point deep in the atmosphere (1 km, top) and close to the surface (1454 km, bottom). As there is less $H^-$ close to the surface, as we can see in figure \ref{fig:part2_9plot1}, the opacity caused by these transitions is much smaller, and so are the extinction coefficients linked to it. All extinctions coefficients are lower close to the surface, because as we can see in figure \ref{fig:part2_4plot}, the mass density is lower. As the mass fraction of hydrogen is more or less constant and the amount of $H^-$ compared to other hydrogen states decreases, it also explains why the extinction caused by non-$H^-$ bound-free transitions remains higher than that caused by $H^-$ transitions. This decrease in $H^-$ is directly linked to the increase in temperature and decrease in electron density, which we can see in figures \ref{fig:part2_3plot} and \ref{fig:part2_6plot2}. As we can see in Boltzmann equation (eq. \ref{eq:boltz1}), the presence of higher energy level atoms, and thus bound-free transitions, is inversely proportional to the temperature, while as we can see in the Saha one (eq. \ref{eq:saha}), the population of the $H^-$ level is directly linked to the electron density. It also decreases differently with temperature because both its multiplicity and energy are different, such that it decreases overall faster than the other levels. In summary, while the opacity caused by $H^-$ dominates deep in the atmosphere of the star, there is too little of it to be of importance close to the surface.
+Figure \ref{fig:part2_9plot2} shows the bound-free (blue) and free-free (green) extinction coefficients due to $H^-$, along with the bound-free extinction due to other atoms (red). They are shown for a point deep in the atmosphere (1 km, top) and close to the surface (1454 km, bottom). There is less $H^-$ close to the surface, as we can see in figure \ref{fig:part2_9plot1}, so the opacity caused by these transitions is much smaller, and the extinction coefficients linked to it are too. All extinctions coefficients are lower close to the surface, because as we can see in figure \ref{fig:part2_4plot}, the total mass density is lower. As the mass fraction of hydrogen is more or less constant and the amount of $H^-$ compared to other hydrogen states decreases, it also explains why the extinction caused by non-$H^-$ bound-free transitions remains higher than that caused by $H^-$ transitions. This decrease in $H^-$ is directly linked to the increase in temperature and decrease in electron density, which we can see in figures \ref{fig:part2_3plot} and \ref{fig:part2_6plot2}. As we can see in Boltzmann equation (eq. \ref{eq:boltz1}), the presence of higher energy level atoms, and thus bound-free transitions, is inversely proportional to the temperature, while as we can see in the Saha one (eq. \ref{eq:saha}), the population of the $H^-$ level is directly linked to the electron density. It also decreases differently with temperature because both its multiplicity and energy are different, such that it decreases overall faster than the other levels. In summary, while the opacity caused by $H^-$ dominates deep in the atmosphere of the star, there is too little of it to be of importance close to the surface.
 
 \subsubsection{The Planck function}
 \begin{figure}[t!]
@@ -262,7 +262,7 @@ B_\nu(\nu, T) = \frac{2 h\nu^3}{c^2}\frac{1}{\exp(\frac{h\nu}{k_BT})-1}.
   I_\nu^+(\tau_\nu=0, \mu) \approx S_\nu(\tau_\nu = 1)
 \end{equation}
 
-The intensity at the stellar surface, at which $\tau_\nu = 0$ and $\mu > 0$, is equal to the source function along the line $\tau_\nu = \mu$. In our case, we want $\mu=1$, or, we consider the emergent intensity to be a source function $S_\nu$ from a line of points perpendicular to the surface. This line of points is defined such that the wavelenth at each point gives us the right optical depth ($\tau_\nu = \mu = 1$) given the composition of the star.
+The intensity at the stellar surface, at which $\tau_\nu = 0$ and $\mu > 0$, is equal to the source function along the line $\tau_\nu = \mu$. In our case, we want $\mu=1$, or, we consider the emergent intensity to be a source function $S_\nu$ from a line of points perpendicular to the surface. This line of points is defined such that the wavelength at each point gives us the right optical depth ($\tau_\nu = \mu = 1$) given the composition of the star.
 
 \subsubsection{The emergent intensity}
 \begin{figure}[t!]
@@ -282,14 +282,14 @@ The statistical equilibrium rate equation for a 2-level atom is eq. \ref{eq:stat
 n_1P_{12} = n_2P_{21},
 \end{equation}
 
-\noindent where $P_{12}$ and $P_{21}$ are the sum of the rates of the processes which excite and de-excite the atoms. These processes are collisional excitation and de-excitation, for which the rates are $C_{12}$ and $C_{21}$, and spontaneous excitation and de-excitations, for which the rates are $A_{12}$ and $B_{21}\vec{J}$. Here, $\vec{J}$ is the radiation field . The last processus is induced de-excitation, for which the rate is $B_{21}\vec{J}$. So the statistical equilibrium rate equation can be rewritten as:
+\noindent where $P_{12}$ and $P_{21}$ are the sums of the rates of the processes which excite and de-excite the atoms. These processes are collisional excitation and de-excitation, for which the rates are $C_{12}$ and $C_{21}$, and spontaneous excitation and de-excitations, for which the rates are $A_{12}$ and $B_{21}\vec{J}$. Here, $\vec{J}$ is the radiation field . The last process is induced de-excitation, for which the rate is $B_{21}\vec{J}$. So the statistical equilibrium rate equation can be rewritten as:
 
 \begin{equation}
 \label{eq:statrate}
 n_1(C_{12} + B_{12}\vec{J}) = n_2(A_{21} + B_{21}\vec{J} + C_{21}).
 \end{equation}
 
-\noindent Then we have that in local thermodynamical equilibrium eq. \ref{eq:LTE_Cs}, 
+\noindent Then we have that in local thermodynamic equilibrium eq. \ref{eq:LTE_Cs}, 
 \begin{equation}
   \label{eq:LTE_Cs}
 C_{12}n_1^{LTE} = C_{21}n_2^{LTE}.
@@ -414,7 +414,7 @@ This last equation is the value of $\epsilon$, the photon destruction probabilit
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part4_Iandzt1Vlam.pdf}
-  \caption{Intensity ($W m^{-2} sr^{-1} Hz^{-1}$) and height (km) at which $\tau_\nu = 1$ in the FALC model for the CaII K line.}
+  \caption{Intensity ($W m^{-2} sr^{-1} Hz^{-1}$) and height (km) at which $\tau_\nu = 1$ as a function of wavelength (nm) in the FALC model for the CaII K line.}
   \label{fig:part4_2plot}
 \end{figure}
 
@@ -431,7 +431,7 @@ Figure \ref{fig:part4_2plot} shows the intensity (red) and height (blue) at whic
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part4_Iandzt1Vlamzoomedoneplot.pdf}
-  \caption{Intensity ($W m^{-2} sr^{-1} Hz^{-1}$) and height (km) at which $\tau_\nu = 1$ in the FALC model for the CaII K line, zoomed in around the central wavelength of the line.}
+  \caption{Intensity ($W m^{-2} sr^{-1} Hz^{-1}$) and height (km) at which $\tau_\nu = 1$ in the FALC model for the CaII K line, in full size (left) and zoomed in around the central wavelength of the line (right).}
   \label{fig:part4_2plot3}
 \end{figure}
 \noindent Finally, figure \ref{fig:part4_2plot3} shows both figures \ref{fig:part4_2plot} and \ref{fig:part4_2plot2} side by side.
@@ -477,7 +477,7 @@ We also need the source function equation, which is equation \ref{eq:linesourcef
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part_4TVz.pdf}
-  \caption{ Planck function, 2-level source function and mean intensity for the CaII K line in brightness units (K) as a function of height (km).}
+  \caption{Planck function, 2-level source function and mean intensity for the CaII K line in brightness units (K) as a function of height (km).}
   \label{fig:part4_3plot}
 \end{figure}
 Figure \ref{fig:part4_3plot} shows the Planck function $B_\nu$ (green), the source function of the Ca II K line $S_\nu$ (red) and the mean intensity $\vec{J}_{\nu_0}$ (dotted blue) in brightness units as a function of height. We can see that bellow about 700 km, both the source function and mean intensity are equal to the source function, while above it, they both become smaller than the Planck function and remain equal.
@@ -497,7 +497,7 @@ Figure \ref{fig:part4_4plot} is the same as figure \ref{fig:part4_3plot}, with a
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part_4epsprobaVheightwtau.pdf}
-  \caption{Destruction probability of photons as a function of both height (km) and optical depth ($\log(\tau_\nu)$) for the Ca II K line, along with different scales to see how it scales with $\tau$}
+  \caption{Destruction probability of photons as a function of both height (km) and optical depth ($\log(\tau_\nu)$) for the Ca II K line, along with different scales to see how it scales with $\tau_\nu$.}
   \label{fig:part4_4plot1}
 \end{figure}
 Figure \ref{fig:part4_4plot1} show the photon destruction probability $\epsilon$ of the Ca II K line in red, and three different ways it could scale with the optical depth $\tau_\nu$. Deep in the atmosphere, the photon is nearly guaranteed to be destroyed because the atmosphere is extremely dense, and the photons are absorbed and re-emitted multiple times. This probability decreases slowly with height, as we can see in figure \ref{fig:part2_4plot} that the mass density decreases nearly linearly with it. When it reaches thermalisation depth, which seems to be around 700 km, the medium is no longer thick enough to guarantee that the photon will be absorbed and re-emitted, and thus that it is at a higher risk of being destroyed. The probability then becomes constant nearly up to the surface as the photons might get scattered but have a lower chance of being destroyed. At the surface, it drops completely, with the mass density. If there is no material to destroy it, it will not be destroyed.
@@ -518,7 +518,7 @@ It means that at the depth where the optical depth is zero, or the surface of th
 \begin{figure}[t!]
   \centering
   \includegraphics[width = 1\textwidth]{images/part_4SLandzt1Vlam.pdf}
-  \caption{Intensity using the Eddingtion-Barbier approximation (blue, $W m^{-2}sr^{-1}Hz^{-1}$), and line profile (green, $W m^{-2}sr^{-1}Hz^{-1}$) of the CaII K line.}
+  \caption{Intensity using the Eddington-Barbier approximation (blue, $W m^{-2}sr^{-1}Hz^{-1}$), and line profile (green, $W m^{-2}sr^{-1}Hz^{-1}$) of the CaII K line.}
   \label{fig:part4_4plot2}
 \end{figure}
 Figure \ref{fig:part4_4plot2} shows the source function of the CaII K line profile as estimated from the Eddington-Barbier approximation (blue). If this approximation was exact, then it should match perfectly with the line profile also shown (green). As it does not, the Eddington-Barbier is not exact, and remains an approximation.
@@ -743,7 +743,7 @@ Figure \ref{fig:part5_4plot} shows the curve created from equation \ref{eq:S} so
   \label{fig:part5_4plot2}
 \end{figure}
 
-Figure \ref{fig:part5_4plot2} is the same but with only the values of $B_\nu$ and the values of $S_\nu$ for different photon destruction probabilities. These are $10^{-2}$ (blue), $10^{-4}$ (orange), $10^{-6}$ (green) and $10^{-8}$ (red) As explained above, the shape of these curve depend on two values, the $\sqrt{\epsilon}$-law which determines the source function at the surface: $S_\nu = \sqrt{\epsilon} B_\nu$ and the thermalisation depth, which is $1/\sqrt{\epsilon}$ here. The maximum optical depth has to be above $10^4$ because that is the thermalisation depth for a photon destruction probability of $10^{-8}$. These curves do respect the points we mentioned above, with thermalisation depths of $10^1$, $10^2$, $10^3$ and $10^4$ respectively, going down to a constant starting around an optical depth of 1 and up to the surface, at $10^{-1}$, $10^{-2}$, $10^{-3}$ and $10^{-4}$ respectively.
+Figure \ref{fig:part5_4plot2} is the same but with only the values of $B_\nu$ and the values of $S_\nu$ for different photon destruction probabilities. These are $10^{-2}$ (blue), $10^{-4}$ (orange), $10^{-6}$ (green) and $10^{-8}$ (red) As explained above, the shape of these curve depend on two values, the $\sqrt{\epsilon}$-law which determines the source function at the surface: $S_\nu = \sqrt{\epsilon} B_\nu$ and the thermalisation depth, which is $1/\sqrt{\epsilon}$ here. The maximum optical depth has to be above $10^4$ because that is the thermalisation depth for a photon destruction probability of $10^{-8}$. These curves do respect the points we mentioned above, with thermalisation depths of $10^1$, $10^2$, $10^3$ and $10^4$ respectively, going down to a constant starting slightly bellow an optical depth of 1 and up to the surface, at $10^{-1}$, $10^{-2}$, $10^{-3}$ and $10^{-4}$ respectively.
 
 \section{Iterative solution to the non-LTE problem}
 \subsection{$\Lambda$-iteration}
@@ -754,7 +754,7 @@ The factor between the absolute error and the correction is $\frac{\lambda_{max}
 
 \subsection{Accelerated $\Lambda$-iteration}
 
-The maximum eigenvalue of the iteration matrix with this new formula is 0.98 for $\epsilon = 10^{-4}$. It decreases with increasing $\epsilon$ and is 0.91 when $\epsilon=0.01$. This is slightly smaller than using the previous method. We saw in the previous section that $\lambda_{max} = 1 - \epsilon$, so to calculate the number of iterations needed to reduce the error by a factor 1000, we can use $n = \ln(10^{-3})/\ln(\lambda_{max})$ instead of the equation used precedently. This new method only takes 321 iterations to reduce the error, and the factor between the absolute error and the correction is of only about 46.
+The maximum eigenvalue of the iteration matrix with this new formula is 0.98 for $\epsilon = 10^{-4}$. It decreases with increasing $\epsilon$ and is 0.91 when $\epsilon=0.01$. This is slightly smaller than using the previous method. We saw in the previous section that $\lambda_{max} = 1 - \epsilon$, so to calculate the number of iterations needed to reduce the error by a factor 1000, we can use $n = \ln(10^{-3})/\ln(\lambda_{max})$ instead of the equation used previously. This new method only takes 321 iterations to reduce the error, and the factor between the absolute error and the correction is of only about 46.
 
 \section{A simple non-LTE radiative transfer code}
 \setcounter{subsection}{3}
@@ -796,7 +796,7 @@ From the first equation, eq. \ref{eq:ALISn+1}, we have :
 \subsection{An optimized Feautrier solver}
 If the vertical depth along a ray is known, then the optical depth along any other ray is equal to $\tau_\nu(\theta) = \tau_{\nu,0}/\cos(\theta)$, where $\theta$ is the angle between the two rays and $\tau_{\nu,0}$ is the optical depth scale along one of the rays. As $\mu = \cos(\theta)$, this is simply $\tau_\nu(\theta) = \tau_{\nu,0}/\mu$.
 
-All of the equations within the function \textit{feautrier} only involve linear and one dimensional operations. As such, it should indeed run in $\mathcal{O}(\textit{n})$ operations. We can also see that while each individual elements within the matrix are found and used, the matrix itself is never constructed. None of the input variables nor the initialised variables are 2D, and no 2D arrays are created. So the Lambda matrix could not have been contructed either.
+All of the equations within the function \textit{feautrier} only involve linear and one dimensional operations. As such, it should indeed run in $\mathcal{O}(\textit{n})$ operations. We can also see that while each individual elements within the matrix are found and used, the matrix itself is never constructed. None of the input variables nor the initialised variables are 2D, and no 2D arrays are created. So the Lambda matrix could not have been constructed either.
 
 \subsection{Write your own radiative transfer code}
 \begin{figure}[t!]
@@ -814,9 +814,9 @@ All of the equations within the function \textit{feautrier} only involve linear 
 \end{figure}
 
 
-The source functions in figure \ref{fig:part7_6plot} corresponds to what is expected. As explained above, the lines are mostly defined by three points: the thermalisation depth, the source function at the surface ($\sqrt{\epsilon}$-law) and the constant region starting around $\tau_\nu = 1$. The thermalisation depth for a Gaussian line-profile is $1/\epsilon$. We can see that the curves do respect this, with thermalisation depths close to these numbers, and source functions at the surface going down to nearly exactly $\sqrt{\epsilon}B_\nu$. The curve for $\epsilon = 10^{-8}$ is slightly less exact, but at such small numbers, it could be caused by numerical errors during the iterations.
+The source functions in figure \ref{fig:part7_6plot} corresponds to what is expected. As explained above, the lines are mostly defined by three points: the thermalisation depth, the source function at the surface ($\sqrt{\epsilon}$-law) and the constant region starting a bit bellow $\tau_\nu = 1$. The thermalisation depth for a Gaussian line-profile is $1/\epsilon$. We can see that the curves do respect this, with thermalisation depths close to these numbers, and source functions at the surface going down to $\sqrt{\epsilon}B_\nu$. The curve for $\epsilon = 10^{-8}$ is slightly less exact, but at such small numbers, it could be caused by numerical errors during the iterations.
 
-The line profiles in figure \ref{fig:part7_6plot2} follow what would be expected from the Eddington-Barbier approximation. The approximation is that the intensity observed from a certain optical depth is equal to the source function observed along a path at angle $\mu$ ($\mu = \cos(\theta)$) equal to the optical depth at the height of the observator. Here, that is looking straight down into the star. The wings of the line originate from the source function deep in the star because their absorption is low, while the line centre originates from much closer to the surface. Both those effects are what we can observe here. The flattening of the centre of the line is caused by the value of the source function at the surface. As the centre of the line is at a minimum equal to this source function, and the y-axis on the figure is not log-scaled, it appears flatter when it is not.
+The line profiles in figure \ref{fig:part7_6plot2} follow what would be expected from the Eddington-Barbier approximation. The approximation is that the intensity observed from a certain optical depth is equal to the source function observed along a path at angle $\mu$ ($\mu = \cos(\theta)$) equal to the optical depth at the height of the observer. Here, that is looking straight down into the star. The wings of the line originate from the source function deep in the star because their absorption is low, while the line centre originates from much closer to the surface. Both those effects are what we can observe here. The flattening of the centre of the line is caused by the value of the source function at the surface. As the centre of the line is at a minimum equal to this source function, and the y-axis on the figure is not log-scaled, it appears flatter when it is not.
 
 \subsection{A simple model of the Ca II K line}
 
@@ -834,7 +834,7 @@ The line profiles in figure \ref{fig:part7_6plot2} follow what would be expected
   \label{fig:part7_7plot2}
 \end{figure}
 
-As we can see by comparing figures \ref{fig:part7_7plot} and \ref{fig:part7_7plot2} to \ref{fig:part4_2plot3}, the results we obtain here are different from the results in section 4.2. This is not surprising, as while it is a basic solver for radiative transfer, our model is still quite basic. The main differences originate from the fact that we use a Gaussian profile, while the model used in section 4.2 uses a Voigt profile adapted into something resembling a Gaussian profile. It also takes into account a background continuum caused by other atoms and effects in the medium. Finally, we are solving for a two-level non-LTE problem, while the line made in section 4.2 is from a model which solves a three-level problem. The line profile would be easy to change in our model by simply modifying the way it is calculated from a gaussian probability density function. The background continuum is slightly more complicated, as it could be added as a constant to the absorption profile, but to make it physical, it would still need to be height dependent. The effect of other atoms on the background might be constant over frequency, but because of the shape of the atmosphere, such as changes in mass density and temperature, it can not be constant in height. This means that some of the functions would have to be modified to take it into account. Finally, the additional level would be much harder to implement, because it changes many assumptions we made. It could not be easily implemented by keeping the basic structure our function has.
+Figure \ref{fig:part7_7plot2} shows the Ca II K line profile obtained from this solver. As we can see by comparing it and figure \ref{fig:part7_7plot} to \ref{fig:part4_2plot3}, the results we obtain here are different from the results in section 4.2. This is not surprising, as while it is a basic solver for radiative transfer, our model is still quite basic. The main differences originate from the fact that we use a Gaussian profile, while the model used in section 4.2 uses a Voigt profile adapted into something resembling a Gaussian profile. It also takes into account a background continuum caused by other atoms and effects in the medium. Finally, we are solving for a two-level non-LTE problem, while the line made in section 4.2 is from a model which solves a three-level problem. The line profile would be easy to change in our model by simply modifying the way it is calculated from a gaussian probability density function. The background continuum is slightly more complicated, as it could be added as a constant to the absorption profile, but to make it physical, it would still need to be height dependent. The effect of other atoms on the background might be constant over frequency, but because of the shape of the atmosphere, such as changes in mass density and temperature, it can not be constant in height. This means that some of the functions would have to be modified to take it into account. Finally, the additional level would be much harder to implement, because it changes many assumptions we made. It could not be easily implemented by keeping the basic structure our function has.
 
 
 \section{A slightly less simple non-LTE radiative transfer code}
@@ -858,7 +858,7 @@ Starting from equation \ref{eq:Imunu},
   \vec{J} = \frac{1}{2}\int_{-1}^{1}\int_{0}^{\infty}\psi_\nu I_{\mu\nu} \mathrm{d}\nu \mathrm{d}\mu,
 \end{equation}
 
-\noindent we can derive a new equation for $S_L$ which takes into account all three of these new more complex definitions. Starting from the equations for $\vec{J}$ and $I_{\mu\nu}$.
+\noindent we can derive a new equation for $S_L$ which takes into account all three of these new more complex definitions which include a background continuum. Starting from the equations for $\vec{J}$ and $I_{\mu\nu}$.
 
 \begin{equation*}
   \centering
@@ -900,7 +900,7 @@ Starting from equation \ref{eq:Imunu},
   \label{fig:part8_plot}
 \end{figure}
 
-This line profile is shown in figure \ref{fig:part8_plot}, along with a zoom in on a smaller region. We can see that the line profile does correspond a lot more to what we can see in section 4.2. The Voigt line profile has much wider wings because Voigt functions have wider wings than Gaussians, but generally less deep centre. It is not the case here because the minimum of the centre is set by the source function. It does lead to the Voigt profile having even wider wings, as they are proportional to the depth of the centre. The main difference for the Gaussian profile between this model and the previous one in 7.7 is that it becomes flat away from the line core. This is due to the continuum, as it is constant over frequency, the intensity becomes constant too further away from the lien profile. 
+This line profile is shown in figure \ref{fig:part8_plot}, along with a zoom in on a smaller region. We can see that the line profile does correspond a lot more to what we can see in section 4.2. The Voigt line profile has much wider wings because Voigt functions have wider wings than Gaussians, but generally less deep centre. It is not the case here because the minimum of the centre is set by the source function. It does lead to the Voigt profile having even wider wings, as they are proportional to the depth of the centre. The main difference for the Gaussian profile between this model and the previous one in 7.7 is that it becomes flat away from the line core. This is due to the continuum, as it is constant over frequency, the intensity becomes constant too further away from the line profile. 
 
 \begin{figure}[t!]
   \centering
@@ -909,7 +909,7 @@ This line profile is shown in figure \ref{fig:part8_plot}, along with a zoom in 
   \label{fig:part8_plot2}
 \end{figure}
 
-The curve of $S_L$, $\vec{J}$ and $B$ as a function of height in the atmosphere are shown in figure \ref{fig:part8_plot2}. The thermalisation depth is the depth at which $S_L$ is no longer equal to $B$, and this happens at $\tau_{\nu, lne ctr} = 10^5$. Both the line profile and source function made by this model correspond much more closely to the results observed in 4.2 than those made in 7.7. It is more angular, but that is easily explained by a difference in resolution between the models.
+The curve of $S_L$, $\vec{J}_\nu$ and $B_\nu$ as a function of height in the atmosphere are shown in figure \ref{fig:part8_plot2}. The thermalisation depth is the depth at which $S_L$ is no longer equal to $B_\nu$, and this happens at $\tau_{\nu} = 10^5$. Both the line profile and source function made by this model correspond much more closely to the results observed in 4.2 than those made in 7.7. It is more angular, but that is easily explained by a difference in resolution between the models.
 
 \pagebreak
 \printbibliography

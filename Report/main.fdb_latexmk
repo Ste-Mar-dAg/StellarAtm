@@ -1,12 +1,12 @@
 # Fdb version 4
-["biber main"] 1781657814.63433 "main.bcf" "main.bbl" "main" 1781660603.5604 0
-  "main.bcf" 1781660602 134453 b2d8775941a63706e91692fba4b604d1 "pdflatex"
+["biber main"] 1781661578.86594 "main.bcf" "main.bbl" "main" 1781695001.188 0
+  "main.bcf" 1781695000 134453 b2d8775941a63706e91692fba4b604d1 "pdflatex"
   "ref.bib" 1781472140 941 7fb85c35b0ef887ea8012fedc795453b ""
   (generated)
   "main.bbl"
   "main.blg"
   (rewritten before read)
-["pdflatex"] 1781660599.04761 "c:/Users/User/Documents/Documents/University/Master_SU/Year_1/IIB/StellarAtm/ComputerLab/ComputerLab/Report/main.tex" "main.pdf" "main" 1781660603.56248 0
+["pdflatex"] 1781694999.19497 "c:/Users/User/Documents/Documents/University/Master_SU/Year_1/IIB/StellarAtm/ComputerLab/ComputerLab/Report/main.tex" "main.pdf" "main" 1781695001.18891 0
   "C:/Users/User/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1777374769 84158 d77284a6843bde1e4b9764f09fb2e89e ""
   "C:/Users/User/AppData/Local/MiKTeX/miktex/data/le/pdftex/pdflatex.fmt" 1776771118 13349829 4a36b8ce873eea7331d01262fddc519c ""
   "C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/tfm/public/amsfonts/cmextra/cmex7.tfm" 1233951848 1004 54797486969f23fa377b128694d548df ""
@@ -115,7 +115,7 @@
   "C:/Users/User/AppData/Local/Programs/MiKTeX/tex/latex/tools/verbatim.sty" 1761901070 7532 26d26e9d8f2ca784270d5da8ec7d102b ""
   "C:/Users/User/AppData/Local/Programs/MiKTeX/tex/latex/url/url.sty" 1388490452 12796 8edb7d69a20b857904dd0ea757c14ec9 ""
   "C:/Users/User/AppData/Local/Programs/MiKTeX/tex/latex/wrapfig/wrapfig.sty" 1044403200 26220 3701aebf80ccdef248c0c20dd062fea9 ""
-  "c:/Users/User/Documents/Documents/University/Master_SU/Year_1/IIB/StellarAtm/ComputerLab/ComputerLab/Report/main.tex" 1781660587 61576 512e1bb9a86eac5c8c29040daf723a15 ""
+  "c:/Users/User/Documents/Documents/University/Master_SU/Year_1/IIB/StellarAtm/ComputerLab/ComputerLab/Report/main.tex" 1781694998 61720 8fabe8e25ff831f138e1d3b345c6fe18 ""
   "images/part2_HVz.pdf" 1781660424 15063 d6c1dc054fa77b39058618cb79076e76 ""
   "images/part2_ITandzVlam.pdf" 1781660380 20092 dd2722aed977d3100e940b97ef1640c1 ""
   "images/part2_TVzett500.pdf" 1781660424 18424 7196cb9f00251097f3e1003512218d54 ""
@@ -145,11 +145,11 @@
   "images/part_7CaIIKline.pdf" 1781659472 16902 eb626647dca894d069850b0226c164e9 ""
   "images/part_7nonLTEsolverJBS.pdf" 1781659454 21232 2a97747c326804c5844b288443f712e1 ""
   "images/part_7nonLTEsolverline.pdf" 1781659454 16986 46968c99e3ce3094ae5ab7b0de0e7972 ""
-  "main.aux" 1781660602 25045 de7aa67e36554231d45998529d04f2a8 "pdflatex"
-  "main.bbl" 1781657824 6589 fbcd53ff82967538c98b9e8690419143 "biber main"
-  "main.out" 1781660602 7109 d131ebe51d68e7bb17c897d87ce584c1 "pdflatex"
-  "main.run.xml" 1781660602 2420 037752900427d53470ab58bfebae51be "pdflatex"
-  "main.tex" 1781660587 61576 512e1bb9a86eac5c8c29040daf723a15 ""
+  "main.aux" 1781695000 25196 071dec0e55786d5f1541ed07768227b0 "pdflatex"
+  "main.bbl" 1781661583 6589 fbcd53ff82967538c98b9e8690419143 "biber main"
+  "main.out" 1781695000 7109 d131ebe51d68e7bb17c897d87ce584c1 "pdflatex"
+  "main.run.xml" 1781695000 2420 037752900427d53470ab58bfebae51be "pdflatex"
+  "main.tex" 1781694998 61720 8fabe8e25ff831f138e1d3b345c6fe18 ""
   (generated)
   "main.aux"
   "main.bcf"

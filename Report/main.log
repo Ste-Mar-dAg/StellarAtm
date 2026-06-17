@@ -1,4 +1,4 @@
-This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.21)  17 JUN 2026 03:43
+This is pdfTeX, Version 3.141592653-2.6-1.40.29 (MiKTeX 26.2) (preloaded format=pdflatex 2026.4.21)  17 JUN 2026 13:16
 entering extended mode
  restricted \write18 enabled.
  file:line:error style messages enabled.
@@ -713,12 +713,12 @@ Underfull \hbox (badness 10000) in paragraph at lines 245--246
  []
 
 [11 <./images/part2_extcoeffVlam.pdf>]
-<images/part2_ITandzVlam.pdf, id=710, 428.55858pt x 322.65492pt>
+<images/part2_ITandzVlam.pdf, id=711, 428.55858pt x 322.65492pt>
 File: images/part2_ITandzVlam.pdf Graphic file (type pdf)
 <use images/part2_ITandzVlam.pdf>
 Package pdftex.def Info: images/part2_ITandzVlam.pdf  used on input line 270.
 (pdftex.def)             Requested size: 437.50787pt x 329.4089pt.
- [12 <./images/part2_zandT(tau=1)Vlam.pdf>] [13 <./images/part2_ITandzVlam.pdf>] [14] [15]
+ [12 <./images/part2_zandT(tau=1)Vlam.pdf>] [13 <./images/part2_ITandzVlam.pdf>] [14]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 412.
@@ -739,50 +739,51 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 412.
 
-<images/part4_Iandzt1Vlam.pdf, id=892, 460.58447pt x 322.65492pt>
+<images/part4_Iandzt1Vlam.pdf, id=885, 460.58447pt x 322.65492pt>
 File: images/part4_Iandzt1Vlam.pdf Graphic file (type pdf)
 <use images/part4_Iandzt1Vlam.pdf>
 Package pdftex.def Info: images/part4_Iandzt1Vlam.pdf  used on input line 416.
 (pdftex.def)             Requested size: 437.50787pt x 306.50073pt.
-<images/part4_Iandzt1Vlamzoomed.pdf, id=894, 460.58447pt x 322.65492pt>
+[15]
+<images/part4_Iandzt1Vlamzoomed.pdf, id=895, 460.58447pt x 322.65492pt>
 File: images/part4_Iandzt1Vlamzoomed.pdf Graphic file (type pdf)
 <use images/part4_Iandzt1Vlamzoomed.pdf>
 Package pdftex.def Info: images/part4_Iandzt1Vlamzoomed.pdf  used on input line 425.
 (pdftex.def)             Requested size: 437.50787pt x 306.50073pt.
-<images/part4_Iandzt1Vlamzoomedoneplot.pdf, id=897, 450.98663pt x 338.52222pt>
+<images/part4_Iandzt1Vlamzoomedoneplot.pdf, id=898, 450.98663pt x 338.52222pt>
 File: images/part4_Iandzt1Vlamzoomedoneplot.pdf Graphic file (type pdf)
 <use images/part4_Iandzt1Vlamzoomedoneplot.pdf>
 Package pdftex.def Info: images/part4_Iandzt1Vlamzoomedoneplot.pdf  used on input line 433.
 (pdftex.def)             Requested size: 437.50787pt x 328.41264pt.
-[16] [17 <./images/part4_Iandzt1Vlam.pdf>]
-<images/part_4TVz.pdf, id=975, 425.57869pt x 312.02145pt>
+ [16 <./images/part4_Iandzt1Vlam.pdf>] [17 <./images/part4_Iandzt1Vlamzoomed.pdf>]
+<images/part_4TVz.pdf, id=1025, 425.57869pt x 312.02145pt>
 File: images/part_4TVz.pdf Graphic file (type pdf)
 <use images/part_4TVz.pdf>
 Package pdftex.def Info: images/part_4TVz.pdf  used on input line 479.
 (pdftex.def)             Requested size: 437.50787pt x 320.77626pt.
-<images/part_4TVzwtau.pdf, id=979, 425.57869pt x 340.80084pt>
+ [18 <./images/part4_Iandzt1Vlamzoomedoneplot.pdf>]
+<images/part_4TVzwtau.pdf, id=1089, 425.57869pt x 340.80084pt>
 File: images/part_4TVzwtau.pdf Graphic file (type pdf)
 <use images/part_4TVzwtau.pdf>
 Package pdftex.def Info: images/part_4TVzwtau.pdf  used on input line 491.
 (pdftex.def)             Requested size: 437.50787pt x 350.36316pt.
- [18 <./images/part4_Iandzt1Vlamzoomed.pdf>]
-<images/part_4epsprobaVheightwtau.pdf, id=1037, 422.75565pt x 340.80084pt>
+<images/part_4epsprobaVheightwtau.pdf, id=1092, 422.75565pt x 340.80084pt>
 File: images/part_4epsprobaVheightwtau.pdf Graphic file (type pdf)
 <use images/part_4epsprobaVheightwtau.pdf>
 Package pdftex.def Info: images/part_4epsprobaVheightwtau.pdf  used on input line 499.
 (pdftex.def)             Requested size: 437.50787pt x 352.69284pt.
- [19 <./images/part4_Iandzt1Vlamzoomedoneplot.pdf>]
-<images/part_4SLandzt1Vlam.pdf, id=1103, 412.96909pt x 322.65492pt>
+ [19 <./images/part_4TVz.pdf>]
+<images/part_4SLandzt1Vlam.pdf, id=1145, 412.96909pt x 322.65492pt>
 File: images/part_4SLandzt1Vlam.pdf Graphic file (type pdf)
 <use images/part_4SLandzt1Vlam.pdf>
 Package pdftex.def Info: images/part_4SLandzt1Vlam.pdf  used on input line 520.
 (pdftex.def)             Requested size: 437.50787pt x 341.85011pt.
-<images/part_4IVtau.pdf, id=1105, 402.57475pt x 322.65492pt>
+<images/part_4IVtau.pdf, id=1147, 402.57475pt x 322.65492pt>
 File: images/part_4IVtau.pdf Graphic file (type pdf)
 <use images/part_4IVtau.pdf>
 Package pdftex.def Info: images/part_4IVtau.pdf  used on input line 528.
 (pdftex.def)             Requested size: 437.50787pt x 350.66284pt.
-
+ [20 <./images/part_4TVzwtau.pdf>]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 535.
@@ -807,12 +808,11 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 537.
 
-[20 <./images/part_4TVz.pdf>] [21 <./images/part_4TVzwtau.pdf>] [22 <./images/part_4epsprobaVheightwtau.pdf>] [23 <./images/part_4SLandzt1Vlam.pdf>] [24 <./images/part_4IVtau.pdf>]
+[21 <./images/part_4epsprobaVheightwtau.pdf>] [22 <./images/part_4SLandzt1Vlam.pdf>] [23 <./images/part_4IVtau.pdf>] [24]
 Overfull \hbox (21.74141pt too wide) detected at line 679
 []
  []
 
-[25]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 697.
@@ -825,23 +825,23 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 697.
 
-<images/part_5Lammatrix.pdf, id=1409, 397.57104pt x 318.16942pt>
+<images/part_5Lammatrix.pdf, id=1404, 397.57104pt x 318.16942pt>
 File: images/part_5Lammatrix.pdf Graphic file (type pdf)
 <use images/part_5Lammatrix.pdf>
 Package pdftex.def Info: images/part_5Lammatrix.pdf  used on input line 701.
 (pdftex.def)             Requested size: 437.50787pt x 350.13307pt.
-[26]
-<images/part_5SJBVtau.pdf, id=1419, 421.09319pt x 313.35455pt>
+[25]
+<images/part_5SJBVtau.pdf, id=1415, 421.09319pt x 313.35455pt>
 File: images/part_5SJBVtau.pdf Graphic file (type pdf)
 <use images/part_5SJBVtau.pdf>
 Package pdftex.def Info: images/part_5SJBVtau.pdf  used on input line 732.
 (pdftex.def)             Requested size: 437.50787pt x 325.58939pt.
-<images/part_5tauVdiffS.pdf, id=1422, 421.09319pt x 313.35455pt>
+<images/part_5tauVdiffS.pdf, id=1418, 421.09319pt x 313.35455pt>
 File: images/part_5tauVdiffS.pdf Graphic file (type pdf)
 <use images/part_5tauVdiffS.pdf>
 Package pdftex.def Info: images/part_5tauVdiffS.pdf  used on input line 741.
 (pdftex.def)             Requested size: 437.50787pt x 325.58939pt.
- [27 <./images/part_5Lammatrix.pdf>]
+ [26 <./images/part_5Lammatrix.pdf>]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 749.
@@ -854,7 +854,7 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 749.
 
-[28 <./images/part_5SJBVtau.pdf>]
+[27 <./images/part_5SJBVtau.pdf>]
 
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 755.
@@ -867,45 +867,45 @@ Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 Package hyperref Warning: Token not allowed in a PDF string (Unicode):
 (hyperref)                removing `math shift' on input line 755.
 
-[29 <./images/part_5tauVdiffS.pdf>]
-<images/part_7nonLTEsolverJBS.pdf, id=1563, 421.09319pt x 313.35455pt>
+[28 <./images/part_5tauVdiffS.pdf>]
+<images/part_7nonLTEsolverJBS.pdf, id=1559, 421.09319pt x 313.35455pt>
 File: images/part_7nonLTEsolverJBS.pdf Graphic file (type pdf)
 <use images/part_7nonLTEsolverJBS.pdf>
 Package pdftex.def Info: images/part_7nonLTEsolverJBS.pdf  used on input line 804.
 (pdftex.def)             Requested size: 437.50787pt x 325.58939pt.
-<images/part_7nonLTEsolverline.pdf, id=1564, 412.96909pt x 312.02145pt>
+<images/part_7nonLTEsolverline.pdf, id=1560, 412.96909pt x 312.02145pt>
 File: images/part_7nonLTEsolverline.pdf Graphic file (type pdf)
 <use images/part_7nonLTEsolverline.pdf>
 Package pdftex.def Info: images/part_7nonLTEsolverline.pdf  used on input line 811.
 (pdftex.def)             Requested size: 437.50787pt x 330.58403pt.
- [30]
-<images/part_7CaIIKJBS.pdf, id=1575, 421.09319pt x 313.35455pt>
+<images/part_7CaIIKJBS.pdf, id=1563, 421.09319pt x 313.35455pt>
 File: images/part_7CaIIKJBS.pdf Graphic file (type pdf)
 <use images/part_7CaIIKJBS.pdf>
 Package pdftex.def Info: images/part_7CaIIKJBS.pdf  used on input line 825.
 (pdftex.def)             Requested size: 437.50787pt x 325.58939pt.
-<images/part_7CaIIKline.pdf, id=1576, 403.38641pt x 322.65492pt>
+ [29]
+<images/part_7CaIIKline.pdf, id=1572, 403.38641pt x 322.65492pt>
 File: images/part_7CaIIKline.pdf Graphic file (type pdf)
 <use images/part_7CaIIKline.pdf>
 Package pdftex.def Info: images/part_7CaIIKline.pdf  used on input line 832.
 (pdftex.def)             Requested size: 437.50787pt x 349.95389pt.
- [31 <./images/part_7nonLTEsolverJBS.pdf>] [32 <./images/part_7nonLTEsolverline.pdf>] [33 <./images/part_7CaIIKJBS.pdf>]
-<images/part8_twolevelgauss.pdf, id=1737, 415.14911pt x 317.16566pt>
+ [30 <./images/part_7nonLTEsolverJBS.pdf>] [31 <./images/part_7nonLTEsolverline.pdf>] [32 <./images/part_7CaIIKJBS.pdf>]
+<images/part8_twolevelgauss.pdf, id=1733, 415.14911pt x 317.16566pt>
 File: images/part8_twolevelgauss.pdf Graphic file (type pdf)
 <use images/part8_twolevelgauss.pdf>
 Package pdftex.def Info: images/part8_twolevelgauss.pdf  used on input line 898.
 (pdftex.def)             Requested size: 437.50787pt x 334.26302pt.
-<images/part8_SJBplot.pdf, id=1739, 414.06694pt x 342.13396pt>
+<images/part8_SJBplot.pdf, id=1735, 414.06694pt x 342.13396pt>
 File: images/part8_SJBplot.pdf Graphic file (type pdf)
 <use images/part8_SJBplot.pdf>
 Package pdftex.def Info: images/part8_SJBplot.pdf  used on input line 907.
 (pdftex.def)             Requested size: 437.50787pt x 361.5013pt.
- [34 <./images/part_7CaIIKline.pdf>] [35 <./images/part8_twolevelgauss.pdf>]
+ [33 <./images/part_7CaIIKline.pdf>] [34 <./images/part8_twolevelgauss.pdf>]
 Overfull \hbox (4.28429pt too wide) in paragraph at lines 916--916
 [][]$\OT1/cmr/m/n/12 https : / / en . wikipedia . org / w / index . php ? title = Density[]of[]air & oldid = 1341492317$[][]
  []
 
-[36 <./images/part8_SJBplot.pdf>] (main.aux)
+[35 <./images/part8_SJBplot.pdf>] (main.aux)
  ***********
 LaTeX2e <2025-11-01>
 L3 programming layer <2026-03-20>
@@ -917,17 +917,17 @@ Package logreq Info: Writing requests to 'main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 19697 strings out of 467690
- 355136 string characters out of 5415450
- 1310178 words of memory out of 5000000
+ 19696 strings out of 467690
+ 355129 string characters out of 5415450
+ 1310249 words of memory out of 5000000
  48417 multiletter control sequences out of 15000+600000
  638197 words of font info for 76 fonts, out of 8000000 for 9000
  1141 hyphenation exceptions out of 8191
- 63i,20n,69p,1873b,5052s stack positions out of 10000i,1000n,20000p,200000b,200000s
+ 63i,20n,69p,1888b,5052s stack positions out of 10000i,1000n,20000p,200000b,200000s
 <C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmbx12.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmex10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi12.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi6.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmmi8.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr12.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr17.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr6.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmr8.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy10.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmsy8.pfb><C:/Users/User/AppData/Local/Programs/MiKTeX/fonts/type1/public/amsfonts/cm/cmti12.pfb>
-Output written on main.pdf (36 pages, 874177 bytes).
+Output written on main.pdf (35 pages, 872869 bytes).
 PDF statistics:
- 1985 PDF objects out of 2073 (max. 8388607)
- 159 named destinations out of 1000 (max. 500000)
+ 1981 PDF objects out of 2073 (max. 8388607)
+ 158 named destinations out of 1000 (max. 500000)
  418 words of extra memory for PDF output out of 10000 (max. 10000000)
 
