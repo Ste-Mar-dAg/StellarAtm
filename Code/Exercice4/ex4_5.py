@@ -3,7 +3,7 @@ import sys
 import matplotlib.pyplot as plt
 from FALC_Constants import *
 
-sys.path.append("C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Code\\Exercice2")
+sys.path.append("Code\\Exercice2")
 from LoadFALC_Constants import falc
 from ex4_3 import SL_CaII
 from ex4_4 import vertint
