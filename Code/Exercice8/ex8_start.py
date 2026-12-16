@@ -5,7 +5,7 @@ import time
 import pickle
 from scipy.special import wofz
 
-imagepath = "C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Report\\images\\"
+imagepath = "Report\\images\\"
 
 #############
 
@@ -139,7 +139,7 @@ def planck(wavelength, T):
 #############
         
 def read_atmos():
-    inputfile = open("C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Models\\AS7017-FALC-atmosphere.pkl", "rb")
+    inputfile = open("Models\\AS7017-FALC-atmosphere.pkl", "rb")
     falc = pickle.load(inputfile)
     inputfile.close()
     return falc
@@ -471,7 +471,7 @@ def solvetwolevel_cont(z, alphac, B, eps, r, maxcorr = 1e-3, nmaxiter = 700,
 #############
    
 def read_linedata():
-    inputfile = open("C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Models\\AS7017-FALC-CaIIK-linedata.pkl", "rb")
+    inputfile = open("Models\\AS7017-FALC-CaIIK-linedata.pkl", "rb")
     CaII = pickle.load(inputfile)
     inputfile.close()
     return CaII
@@ -488,7 +488,7 @@ def ex8():
 
     z = falc.z
     adamp= caii.adamp
-    r = np.asarray(np.load("ComputerLab\\Code\\Exercice8\\ex8_r.npy"))*2
+    r = np.asarray(np.load("Code\\Exercice8\\ex8_r.npy"))*2
     tauc = falc.t500/2.
     lgtauc = np.log10(tauc)
     alphac = -1*derivative(z,tauc)
