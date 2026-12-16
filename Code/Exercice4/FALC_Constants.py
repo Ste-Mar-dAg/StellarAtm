@@ -12,8 +12,8 @@ __main__.Atomdata = Atomdata
 import pickle
 
 # Set up path to save figures to
-filepath = "C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Models\\AS7017-FALC-CaIIK-linedata.pkl"
-imagepath = "C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Report\\images\\"
+filepath = "Models\\AS7017-FALC-CaIIK-linedata.pkl"
+imagepath = "Report\\images\\"
 
 
 
