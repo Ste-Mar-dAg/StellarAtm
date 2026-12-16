@@ -2,8 +2,8 @@ import sys
 import numpy as np
 import matplotlib.pyplot as plt
 
-sys.path.append("C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Code\\Exercice2")
-sys.path.append("C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Code\\Exercice4")
+sys.path.append("Code\\Exercice2")
+sys.path.append("Code\\Exercice4")
 from ex2_9 import Planck
 from ex4_4 import falc, epsilon
 from ex7_6 import nonLTEsolver
