@@ -1,7 +1,7 @@
 import sys
 import numpy as np
 
-sys.path.append("C:\\Users\\User\\Documents\\Documents\\University\\Master_SU\\Year_1\\IIB\\StellarAtm\\ComputerLab\\ComputerLab\\Code\\Exercice5\\")
+sys.path.append("Code\\Exercice5\\")
 from ex5_3 import lambda_matrix
 
 def getF(epsilon, tau, n):
